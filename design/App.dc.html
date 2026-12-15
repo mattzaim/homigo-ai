@@ -260,7 +260,7 @@ button{cursor:pointer;background:none;border:none;padding:0}
 </div>
 </sc-if>
 </div>
-<button class="dark" onClick="{{ pickApple }}" style="display:flex;justify-content:space-between;align-items:center;{{ m1 }}"><span style="display:flex;gap:12px;align-items:center"><span style="width:16px;height:16px;border-radius:50%;border:2px solid #fff;{{ r1 }}"></span>Apple Pay</span><span style="font-size:20px"></span></button>
+<button class="dark" onClick="{{ pickApple }}" style="display:flex;justify-content:space-between;align-items:center;{{ m1 }}"><span style="display:flex;gap:12px;align-items:center"><span style="width:16px;height:16px;border-radius:50%;border:2px solid #fff;{{ r1 }}"></span>Apple Pay</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true" style="display:block"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg></button>
 <button class="dark" onClick="{{ pickPaypal }}" style="display:flex;justify-content:space-between;align-items:center;{{ m2 }}"><span style="display:flex;gap:12px;align-items:center"><span style="width:16px;height:16px;border-radius:50%;border:2px solid #fff;{{ r2 }}"></span>PayPal</span><b style="font-size:20px;font-style:italic">P</b></button>
 </div>
 <div style="text-align:center;padding:22px 0 16px"><button class="cta" style="width:300px" onClick="{{ book }}">{{ bookLabel }}</button></div>
@@ -373,24 +373,24 @@ button{cursor:pointer;background:none;border:none;padding:0}
 
 <sc-if value="{{ loginOpen }}" hint-placeholder-val="{{ false }}">
 <div style="position:absolute;inset:0;background:rgba(255,255,255,.55);backdrop-filter:blur(6px);z-index:40"></div>
-<div role="dialog" aria-modal="true" aria-label="Log in or sign up" style="position:absolute;left:16px;right:16px;top:96px;background:#fff;border-radius:32px;padding:22px 22px 18px;z-index:41;box-shadow:0 18px 50px rgba(0,0,0,.22)">
-<div style="display:flex;justify-content:space-between;align-items:flex-start"><div><h2 style="margin:0;font-size:24px;font-weight:800">{{ loginTitle }}</h2><p style="margin:4px 0 0;font-size:14px;color:#6E6E6E">{{ loginSub }}</p></div>
-<button onClick="{{ closeLogin }}" aria-label="Close" style="width:44px;height:44px;margin:-6px -8px 0 0;border-radius:50%;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"></path></svg></button></div>
+<div role="dialog" aria-modal="true" aria-label="Log in or sign up" style="position:absolute;left:22px;right:22px;top:110px;background:#fff;border-radius:32px;padding:20px 22px 14px;z-index:41;box-shadow:0 18px 50px rgba(0,0,0,.2)">
+<button onClick="{{ closeLogin }}" aria-label="Close" style="position:absolute;right:10px;top:10px;width:40px;height:40px;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="#F2F2F2" stroke="#8A8A8A" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
 <sc-if value="{{ lForm }}" hint-placeholder-val="{{ true }}">
-<div role="tablist" style="display:flex;background:#F1F1F1;border-radius:14px;padding:4px;margin-top:16px"><button role="tab" onClick="{{ tabLogin }}" style="flex:1;height:38px;border-radius:11px;font-size:15px;{{ tabLSt }}">Log in</button><button role="tab" onClick="{{ tabSignup }}" style="flex:1;height:38px;border-radius:11px;font-size:15px;{{ tabSSt }}">Sign up</button></div>
-<sc-if value="{{ signup }}" hint-placeholder-val="{{ false }}"><label style="display:block;font-size:14px;font-weight:700;margin-top:14px">Full name<input class="field" value="{{ name }}" onChange="{{ onName }}" placeholder="Your name" style="margin-top:6px;font-weight:400;color:#444;height:46px"></label></sc-if>
-<label style="display:block;font-size:14px;font-weight:700;margin-top:14px">E-mail<input class="field" type="email" value="{{ email }}" onChange="{{ onEmail }}" placeholder="you@example.com" style="margin-top:6px;font-weight:400;color:#444;height:46px;{{ emailSt }}"></label>
-<label style="display:block;font-size:14px;font-weight:700;margin-top:12px">Password<span style="position:relative;display:block;margin-top:6px"><input class="field" type="{{ pwType }}" value="{{ pw }}" onChange="{{ onPw }}" placeholder="At least 6 characters" style="font-weight:400;color:#444;height:46px;padding-right:48px"><button onClick="{{ togglePw }}" aria-label="Show password" style="position:absolute;right:4px;top:1px;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></button></span></label>
-<sc-if value="{{ notSignup }}" hint-placeholder-val="{{ true }}"><div style="text-align:right;margin-top:6px"><button onClick="{{ forgot }}" style="color:#B35C00;font-size:13px;font-weight:700;height:32px">Forgot password?</button></div></sc-if>
-<sc-if value="{{ loginErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:6px 0 0;color:#C0392B;font-size:13px;font-weight:700">{{ loginErr }}</p></sc-if>
-<button onClick="{{ submitLogin }}" class="cta" style="width:100%;margin-top:12px;font-size:17px">{{ loginBtn }}</button>
-<div style="display:flex;align-items:center;gap:10px;margin:14px 0 12px;color:#6E6E6E;font-size:13px"><span style="flex:1;height:1px;background:#E2E2E2"></span>or<span style="flex:1;height:1px;background:#E2E2E2"></span></div>
-<button onClick="{{ faceId }}" style="width:100%;height:46px;border-radius:14px;border:1.5px solid #8A8A8A;display:flex;align-items:center;justify-content:center;gap:10px;font-size:15px;font-weight:700"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2" aria-hidden="true"><path d="M3 8V5a2 2 0 012-2h3M16 3h3a2 2 0 012 2v3M21 16v3a2 2 0 01-2 2h-3M8 21H5a2 2 0 01-2-2v-3M9 9v1M15 9v1M8 15c2 2 6 2 8 0"></path></svg>Continue with Face ID</button>
-<div style="display:flex;gap:10px;margin-top:10px"><sc-for list="{{ socials }}" as="s" hint-placeholder-count="3"><button onClick="{{ s.go }}" aria-label="Continue with {{ s.name }}" style="flex:1;height:46px;border-radius:14px;border:1.5px solid #8A8A8A;display:flex;align-items:center;justify-content:center;gap:6px;font-size:14px;font-weight:700"><b style="font-size:18px">{{ s.g }}</b>{{ s.name }}</button></sc-for></div>
-<div style="text-align:center;margin-top:14px"><button onClick="{{ guest }}" style="font-size:15px;font-weight:800;text-decoration:underline;height:36px">Continue as a guest</button><p style="margin:0;font-size:12px;color:#6E6E6E">No account needed to browse or book.</p></div>
+<div style="display:flex;gap:4px;background:#F0F0F0;border-radius:999px;padding:4px;margin:0 48px 18px 0"><button onClick="{{ tabLogin }}" style="flex:1;font-size:15px;font-weight:700;height:36px;border-radius:999px;{{ tabLSt }}">Log in</button><button onClick="{{ tabSignup }}" style="flex:1;font-size:15px;font-weight:700;height:36px;border-radius:999px;{{ tabSSt }}">Sign up</button></div>
+<sc-if value="{{ signup }}" hint-placeholder-val="{{ false }}"><label style="display:block;font-size:14px;font-weight:700;color:#333;margin-bottom:12px">Full name<input class="field" value="{{ name }}" onChange="{{ onName }}" placeholder="Your name" style="margin-top:6px;font-weight:400;color:#444"></label></sc-if>
+<label style="display:block;font-size:14px;font-weight:700;color:#333">E-Mail</label>
+<div style="display:flex;gap:12px;align-items:center;margin-top:6px"><input class="field" type="email" aria-label="E-Mail" value="{{ email }}" onChange="{{ onEmail }}" placeholder="example@email.com" style="color:#444;{{ emailSt }}"><button onClick="{{ faceId }}" aria-label="Log in with Face ID" style="width:44px;height:44px;flex-shrink:0"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#777" stroke-width="2" aria-hidden="true"><path d="M3 8V5a2 2 0 012-2h3M16 3h3a2 2 0 012 2v3M21 16v3a2 2 0 01-2 2h-3M8 21H5a2 2 0 01-2-2v-3M9 9v1M15 9v1M8 15c2 2 6 2 8 0"/></svg></button></div>
+<div style="display:flex;justify-content:space-between;margin-top:14px;font-size:14px"><b style="color:#333">Password</b><button onClick="{{ forgot }}" style="color:#999;text-decoration:underline;font-size:14px">Forgot?</button></div>
+<div style="display:flex;gap:12px;align-items:center;margin-top:6px"><div style="position:relative;flex:1"><input class="field" type="{{ pwType }}" aria-label="Password" value="{{ pw }}" onChange="{{ onPw }}" placeholder="Type here..." style="color:#444;padding-right:44px"><button onClick="{{ togglePw }}" aria-label="Show password" style="position:absolute;right:8px;top:8px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.2" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+</div>
+<sc-if value="{{ loginErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:8px 0 0;color:#C0392B;font-size:13px;font-weight:700">{{ loginErr }}</p></sc-if>
+<button onClick="{{ submitLogin }}" style="width:100%;height:46px;margin-top:14px;border-radius:999px;background:#F7A23F;color:#2B1600;font-weight:800;font-size:16px">{{ loginBtn }}</button>
+<div style="display:flex;align-items:center;gap:10px;margin-top:16px;font-size:13px;color:#999"><span style="flex:1;height:1px;background:#E2E2E2"></span>or continue with<span style="flex:1;height:1px;background:#E2E2E2"></span></div>
+<div style="display:flex;justify-content:center;gap:18px;margin-top:8px"><sc-for list="{{ socials }}" as="s" hint-placeholder-count="3"><button onClick="{{ s.go }}" aria-label="Continue with {{ s.name }}" style="width:52px;height:52px;border-radius:50%;background:#444;color:#fff;font-size:24px;font-weight:800">{{ s.g }}<sc-if value="{{ s.apple }}" hint-placeholder-val="{{ false }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true" style="display:block;margin:auto"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg></sc-if></button></sc-for></div>
+<div style="text-align:center;margin-top:12px"><button onClick="{{ guest }}" style="font-size:14px;text-decoration:underline;height:32px">Continue as a Guest</button></div>
 </sc-if>
 <sc-if value="{{ lVerify }}" hint-placeholder-val="{{ false }}">
-<p style="margin:16px 0 14px;font-size:14px;color:#6E6E6E">{{ vNote }}</p>
+<h2 class="h2" style="font-size:20px">Verify it's you</h2><p style="margin:6px 0 14px;text-align:center;font-size:14px;color:#777">{{ vNote }}</p>
 <div style="display:flex;gap:12px"><button class="chip" onClick="{{ vMail }}" style="flex:1;justify-content:center;height:44px;{{ vMailSt }}">E-Mail</button><button class="chip" onClick="{{ vSms }}" style="flex:1;justify-content:center;height:44px;{{ vSmsSt }}">SMS</button></div>
 <sc-if value="{{ vOpt }}" hint-placeholder-val="{{ false }}">
 <label style="display:block;font-size:14px;font-weight:700;color:#333;margin:18px 0 6px;text-align:center">Enter the 4-digit code</label>
@@ -407,7 +407,7 @@ button{cursor:pointer;background:none;border:none;padding:0}
 </sc-if>
 
 <sc-if value="{{ toast }}" hint-placeholder-val="{{ false }}">
-<div role="status" style="position:absolute;left:16px;right:16px;bottom:26px;background:#8A8A8A;color:#fff;box-shadow:0 6px 18px rgba(0,0,0,.18);border-radius:14px;padding:13px 16px;font-family:Nunito,system-ui,sans-serif;font-size:16px;font-weight:700;text-align:center;z-index:70">{{ toast }}</div>
+<div role="status" style="position:absolute;left:50%;transform:translateX(-50%);bottom:5px;white-space:nowrap;max-width:360px;overflow:hidden;text-overflow:ellipsis;background:#8A8A8A;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);border-radius:999px;padding:3px 14px;font-family:Nunito,system-ui,sans-serif;font-size:12px;font-weight:700;text-align:center;z-index:70">{{ toast }}</div>
 </sc-if>
 </div>
 </x-dc>
@@ -417,7 +417,8 @@ componentDidMount() {
   this.timers = [];
   const later = (ms, f) => this.timers.push(setTimeout(f, ms));
   later(1300, () => this.setState({ screen: 'skeleton' }));
-  later(2200, () => this.setState({ screen: 'app', login: this.S().logged ? null : 'form' }));
+  later(2200, () => this.setState({ screen: 'app' }));
+  later(5200, () => { const st = this.S(); if (!st.logged && !st.guest && !st.login && st.screen === 'app' && !st.panel && !st.filtersOpen) this.setState({ login: 'form' }); });
 }
 componentDidUpdate() { const n = this.S(); const key = n.screen + '|' + n.tab + '|' + n.view; if (this.main && this._viewKey !== undefined && this._viewKey !== key) this.main.scrollTop = 0; this._viewKey = key; }
 componentWillUnmount() { (this.timers || []).forEach(clearTimeout); }
@@ -489,6 +490,8 @@ renderVals() {
       about: 'Comfortable ' + type.toLowerCase() + ' in ' + city.split(',')[0] + ', close to cafés, transit and the best of ' + loc + '. Photos coming soon.' });
     gid++;
   }));
+  const PIN = DATA.find((l) => l.city === 'Chelsea, NYC');
+  Object.assign(PIN, { type: 'Hotel', tag: 'Top Picks', rate: 4.9, about: 'Comfortable hotel in Chelsea, close to cafés, transit and the best of New York City. Photos coming soon.' });
   const rate = s.cur === '€' ? 0.92 : 1;
   const fmt = (n) => s.cur + Math.round(n * rate).toLocaleString('en-US');
   const DAY = 86400000;
@@ -523,7 +526,7 @@ renderVals() {
   const booked = (l, t) => (Math.floor(Math.round(t / DAY) / 3) + l.id * 5) % 13 === 0;
   const rangeFree = (l, a, b) => { for (let t = a; t < b; t += DAY) if (booked(l, t)) return false; return true; };
   const isAvail = (l) => !nights || rangeFree(l, S0, E0);
-  const res = DATA.filter((l) => match(l) && (s.showUnavail || isAvail(l))).sort(sorters[s.sort]).sort((a, b) => isAvail(b) - isAvail(a));
+  const res = DATA.filter((l) => match(l) && (s.showUnavail || isAvail(l))).sort(sorters[s.sort]).sort((a, b) => isAvail(b) - isAvail(a)).sort((a, b) => (b === PIN) - (a === PIN));
   const unavailN = res.filter((l) => !isAvail(l)).length;
   const fav = (id) => () => { const f = { ...s.favs, [id]: !s.favs[id] }; set({ favs: f }); toast(f[id] ? 'Saved to Favorites' : 'Removed from Favorites'); };
   const open = (id) => () => set({ screen: 'listing', sel: id, sortOpen: false });
@@ -727,11 +730,11 @@ renderVals() {
     loginOpen: !!s.login && (isApp || s.screen === 'listing' || s.screen === 'booking'), lForm: s.login === 'form', lVerify: s.login === 'verify',
     closeLogin: () => set({ login: null, pending: false }), signup: s.signup,
     tabLogin: () => set({ signup: false, loginErr: '' }), tabSignup: () => set({ signup: true, loginErr: '' }),
-    tabLSt: !s.signup ? 'background:#fff;font-weight:800;box-shadow:0 1px 3px rgba(0,0,0,.15)' : 'color:#6E6E6E', tabSSt: s.signup ? 'background:#fff;font-weight:800;box-shadow:0 1px 3px rgba(0,0,0,.15)' : 'color:#6E6E6E',
+    tabLSt: !s.signup ? 'background:#8A8A8A;color:#fff' : 'color:#6E6E6E', tabSSt: s.signup ? 'background:#8A8A8A;color:#fff' : 'color:#6E6E6E',
     name: s.name, onName: (e) => set({ name: e.target.value }),
     email: s.email, onEmail: (e) => set({ email: e.target.value, loginErr: '' }), emailSt: /.+@.+\..+/.test(s.email) ? 'border-color:#2EA44F' : '',
     pw: s.pw, onPw: (e) => set({ pw: e.target.value, loginErr: '' }), pwType: s.showPw ? 'text' : 'password', togglePw: () => set({ showPw: !s.showPw }),
-    loginBtn: s.signup ? 'Create account' : 'Log in', notSignup: !s.signup,
+    loginBtn: s.signup ? 'Sign up' : 'Log in', notSignup: !s.signup,
     loginTitle: s.login === 'verify' ? 'Verify it\'s you' : s.signup ? 'Create your account' : 'Welcome back', loginSub: s.login === 'verify' ? 'One last step to keep your account safe.' : s.signup ? 'Save stays and see your trips anywhere.' : 'Log in to book faster and see your trips.', loginErr: s.loginErr,
     submitLogin: () => {
       if (!/.+@.+\..+/.test(s.email)) return set({ loginErr: 'Enter a valid e-mail address' });
@@ -741,7 +744,7 @@ renderVals() {
     },
     forgot: () => toast(s.email ? 'Reset link sent to ' + s.email : 'Enter your e-mail first'),
     faceId: () => finishLogin('Face ID'),
-    socials: [['Google', 'G'], ['Facebook', 'f'], ['Apple', '']].map(([n, g]) => ({ name: n, g, go: () => finishLogin(n) })),
+    socials: [['Google', 'G'], ['Facebook', 'f'], ['Apple', '']].map(([n, g]) => ({ name: n, g, apple: n === 'Apple', go: () => finishLogin(n) })),
     guest: () => { set({ login: null, pending: false, guest: true, screen: s.pending ? 'booking' : s.screen }); toast(s.pending ? 'Booking as a guest' : 'Browsing as a guest'); },
     vNote: s.vOpt ? 'Code sent via ' + s.vOpt + (s.vOpt === 'E-Mail' ? ' to ' + s.email.replace(/^(..).*@/, '$1•••@') : ' to •••• 4821') : 'Select how you want to receive your code',
     vOpt: s.vOpt, vMail: () => set({ vOpt: 'E-Mail', code: '' }), vSms: () => set({ vOpt: 'SMS', code: '' }),
