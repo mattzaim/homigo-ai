@@ -1,0 +1,4 @@
+{
+  "cleanUrls": true,
+  "headers": [{ "source": "/design/(.*)", "headers": [{ "key": "Cache-Control", "value": "no-cache" }] }]
+}

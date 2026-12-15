@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HomiGo — hotel booking prototype</title>
+<meta name="description" content="HomiGo: a more intuitive hotel booking experience. Interactive prototype by Matt Zaim.">
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+  html, body { margin: 0; height: 100%; overscroll-behavior: none; }
+  body { background: #F4EFE8; font-family: Nunito, system-ui, sans-serif; }
+  .stage { height: 100vh; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 24px 16px; box-sizing: border-box; }
+  .bezel { padding: 10px; border-radius: 56px; background: #1C1C1E; box-shadow: 0 30px 80px rgba(60,40,20,.28); }
+  .screen { width: 402px; height: 874px; border-radius: 46px; overflow: hidden; position: relative; background: #fff; }
+  .island { position: absolute; top: 11px; left: 50%; transform: translateX(-50%); width: 124px; height: 36px; border-radius: 20px; background: #000; z-index: 100; pointer-events: none; display: flex; align-items: center; justify-content: flex-end; padding-right: 12px; box-sizing: border-box; }
+  .island span { width: 11px; height: 11px; border-radius: 50%; background: radial-gradient(circle at 35% 35%, #2a2a3a, #0a0a12 70%); }
+  #app { width: 402px; height: 874px; }
+</style>
+</head>
+<body>
+<div class="stage">
+  <div class="bezel" id="bezel">
+    <div class="screen">
+      <div id="app"></div>
+      <div class="island" aria-hidden="true"><span></span></div>
+    </div>
+  </div>
+</div>
+<script src="https://unpkg.com/react@18.3.1/umd/react.production.min.js" crossorigin></script>
+<script src="https://unpkg.com/react-dom@18.3.1/umd/react-dom.production.min.js" crossorigin></script>
+<script src="runtime/dc-runtime.js"></script>
+<script>
+  function fit() {
+    var z = Math.max(0.4, Math.min(1, (innerHeight - 48) / 894, (innerWidth - 32) / 422));
+    document.getElementById('bezel').style.zoom = z.toFixed(3);
+  }
+  addEventListener('resize', fit); fit();
+  DCRuntime.mount('design/App.dc.html', document.getElementById('app'));
+</script>
+</body>
+</html>
