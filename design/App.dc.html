@@ -13,20 +13,20 @@
 body{margin:0}
 button,input{font-family:inherit;color:inherit}
 button{cursor:pointer;background:none;border:none;padding:0}
-.pill{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:40px;border-radius:12px;border:1.5px solid #8A8A8A;background:#fff;font-size:15px;color:#444}
-.tag{font-size:11px;font-weight:700;padding:3px 9px;border-radius:7px;background:#F7A23F;color:#2B1600}
-.badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:7px;background:#fff;color:#444;border:1px solid #9A9A9A}
-.chip{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:12px;border:1.5px solid #8A8A8A;font-size:14px;background:#fff;color:#444}
-.cta{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 28px;border-radius:14px;background:#F7A23F;color:#2B1600;font-size:18px;font-weight:800}
-.field{height:40px;border-radius:12px;border:1.5px solid #8A8A8A;padding:0 14px;font-size:15px;box-sizing:border-box;background:#fff;outline:none;width:100%}
-.field:focus{border-color:#F7A23F}
+.pill{flex:1;display:flex;align-items:center;justify-content:center;gap:6px;height:40px;border-radius:12px;border:1.5px solid var(--hg-acc);background:var(--hg-surf);font-size:15px;color:var(--hg-ink)}
+.tag{font-size:11px;font-weight:700;padding:3px 9px;border-radius:7px;background:var(--hg-p);color:var(--hg-op)}
+.badge{font-size:12px;font-weight:700;padding:3px 9px;border-radius:7px;background:var(--hg-surf);color:var(--hg-ink);border:1px solid #9A9A9A}
+.chip{display:inline-flex;align-items:center;height:36px;padding:0 14px;border-radius:12px;border:1.5px solid var(--hg-acc);font-size:14px;background:var(--hg-surf);color:var(--hg-ink)}
+.cta{display:inline-flex;align-items:center;justify-content:center;height:50px;padding:0 28px;border-radius:14px;background:var(--hg-p);color:var(--hg-op);font-size:18px;font-weight:800}
+.field{height:40px;border-radius:12px;border:1.5px solid var(--hg-acc);padding:0 14px;font-size:15px;box-sizing:border-box;background:var(--hg-field, var(--hg-surf));color:var(--hg-ink) !important;outline:none;width:100%}.locq::placeholder{color:var(--hg-mut);opacity:1}.field::placeholder{color:var(--hg-mut);opacity:1}.field:focus{border-color:var(--hg-p)}
+.field:focus{border-color:var(--hg-p)}
 .row{display:flex;justify-content:space-between;font-size:15px;padding:3px 0}
 .h2{margin:0;font-size:22px;font-weight:700;text-align:center}
-.sk{background:#D6D6D6;border-radius:10px;display:block}
-.sheet{position:absolute;left:0;right:0;background:#fff;z-index:20}
+.sk{background:var(--hg-line);border-radius:10px;display:block}
+.sheet{position:absolute;left:0;right:0;background:var(--hg-surf);z-index:20}
 .navb{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:14px;font-weight:700;min-width:70px}
 @keyframes spin{to{transform:rotate(360deg)}}
-.dark{background:#444;border-radius:18px;padding:16px 18px;color:#fff;font-weight:700}
+.dark{background:var(--hg-dk);border-radius:18px;padding:16px 18px;color:#fff;font-weight:700}
 .pimg{background-size:cover!important;background-position:center!important;background-repeat:no-repeat!important}
 .pimg>svg{display:none}
 @keyframes hgDrop{from{transform:translateY(-100%)}to{transform:none}}
@@ -77,34 +77,34 @@ button{cursor:pointer;background:none;border:none;padding:0}
 .p-bedroom4{background-image:url(https://cdn.jsdelivr.net/gh/mattzaim/homigo-ai@main/bedroom4.webp),url(/_blob/3604080f708a74150115ea2df85a91a0)}
 </style>
 </helmet>
-<div style="width:402px;height:874px;position:relative;overflow:hidden;background:#fff;font-family:Nunito,system-ui,sans-serif;color:#444;display:flex;flex-direction:column">
+<div ref="{{ rootRef }}" style="{{ themeVars }};width:402px;height:874px;position:relative;overflow:hidden;background:var(--hg-surf);font-family:Nunito,system-ui,sans-serif;color:var(--hg-ink);display:flex;flex-direction:column">
 
 <sc-if value="{{ isSplash }}" hint-placeholder-val="{{ false }}">
-<div style="position:absolute;inset:0;background:#F7A23F;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;z-index:50">
-<svg width="190" height="120" viewBox="0 0 190 120" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 72L90 6l78 70c6 6 2 14-8 14-30 4-60-6-90-14-20-6-38 0-52 8"></path><path d="M8 110c22-12 44-12 74-2s54 10 86 0"></path><path d="M146 30v28"></path></svg>
-<span style="color:#fff;font-size:30px;font-weight:700;letter-spacing:12px">HomiGo</span>
+<div style="position:absolute;inset:0;background:var(--hg-sbg, var(--hg-p));display:flex;flex-direction:column;align-items:center;justify-content:center;gap:22px;z-index:50">
+<svg width="140" height="150" viewBox="0 0 80 86" aria-hidden="true"><path d="M12 80V38a28 28 0 0 1 56 0v42" fill="none" stroke="var(--hg-sfg, #fff)" stroke-width="10" stroke-linecap="round"></path><circle cx="52" cy="58" r="5" fill="var(--hg-sdot, var(--hg-op))"></circle></svg>
+<span style="font-size:38px;font-weight:800;letter-spacing:1px;color:var(--hg-sfg, #fff)">HomiGo</span>
 </div>
 </sc-if>
 
 <sc-if value="{{ showHeader }}" hint-placeholder-val="{{ true }}">
-<header style="padding:32px 18px 14px;box-shadow:0 6px 14px rgba(0,0,0,.07);border-radius:0 0 26px 26px;background:#fff;position:relative;z-index:5;flex-shrink:0">
-<div style="display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#888;padding:0 6px 10px">
-<button onClick="{{ toggleCur }}" style="font-weight:700;color:#888">文A &nbsp;•&nbsp; {{ cur }}</button><span>{{ hello }}</span></div>
-<div style="display:flex;align-items:center;justify-content:space-between;height:58px;border-radius:30px;border:2px solid #777;padding:0 16px;box-shadow:0 3px 8px rgba(0,0,0,.15)">
-<button onClick="{{ openFilters }}" aria-label="Filters" style="display:flex;position:relative"><svg width="28" height="24" viewBox="0 0 26 22" fill="none" stroke="#444" stroke-width="2.2" aria-hidden="true"><path d="M2 5h22M2 11h22M2 17h22"></path><circle cx="8" cy="5" r="2.5" fill="#fff"></circle><circle cx="17" cy="11" r="2.5" fill="#fff"></circle><circle cx="8" cy="17" r="2.5" fill="#fff"></circle></svg><sc-if value="{{ fCount }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;top:-8px;right:-10px;background:#F7A23F;color:#2B1600;font-size:11px;font-weight:800;border-radius:9px;padding:0 5px">{{ fCount }}</span></sc-if></button>
+<header style="padding:32px 18px 14px;box-shadow:0 6px 14px rgba(0,0,0,.07);border-radius:0 0 26px 26px;background:var(--hg-surf);position:relative;z-index:5;flex-shrink:0">
+<div style="display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--hg-mut);padding:0 6px 10px">
+<button onClick="{{ toggleCur }}" style="font-weight:700;color:var(--hg-mut)">文A &nbsp;•&nbsp; {{ cur }}</button><span>{{ hello }}</span></div>
+<div style="display:flex;align-items:center;justify-content:space-between;height:58px;border-radius:30px;border:2px solid var(--hg-mut);padding:0 16px;box-shadow:0 3px 8px rgba(0,0,0,.15)">
+<button onClick="{{ openFilters }}" aria-label="Filters" style="display:flex;position:relative"><svg width="28" height="24" viewBox="0 0 26 22" fill="none" stroke="var(--hg-ink)" stroke-width="2.2" aria-hidden="true"><path d="M2 5h22M2 11h22M2 17h22"></path><circle cx="8" cy="5" r="2.5" fill="#fff"></circle><circle cx="17" cy="11" r="2.5" fill="#fff"></circle><circle cx="8" cy="17" r="2.5" fill="#fff"></circle></svg><sc-if value="{{ fCount }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;top:-8px;right:-10px;background:var(--hg-p);color:var(--hg-op);font-size:11px;font-weight:800;border-radius:9px;padding:0 5px">{{ fCount }}</span></sc-if></button>
 <button onClick="{{ openLoc }}" style="flex:1;display:flex;flex-direction:column;align-items:center">
 <sc-if value="{{ hasLoc }}" hint-placeholder-val="{{ false }}"><span style="font-size:20px">{{ loc }}</span></sc-if>
-<sc-if value="{{ noLoc }}" hint-placeholder-val="{{ true }}"><span style="font-size:20px">Find your <b style="color:#F7A23F;font-weight:600">stay</b></span></sc-if>
-<span style="font-size:12px;color:#888">{{ dateLabel }} <span style="color:#F7A23F">•</span> {{ guestLabel }}</span></button>
-<button onClick="{{ openLoc }}" aria-label="Search"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="M15.5 15.5L22 22"></path></svg></button>
+<sc-if value="{{ noLoc }}" hint-placeholder-val="{{ true }}"><span style="font-size:20px">Find your <b style="color:var(--hg-p);font-weight:600">stay</b></span></sc-if>
+<span style="font-size:12px;color:var(--hg-mut)"><span role="button" aria-label="Pick dates" onClick="{{ openDatesBar }}" style="text-decoration:underline;text-underline-offset:2px;padding:4px 2px">{{ dateLabel }}</span> <span style="color:var(--hg-p)">•</span> <span role="button" aria-label="Pick guests" onClick="{{ openGuestsBar }}" style="text-decoration:underline;text-underline-offset:2px;padding:4px 2px">{{ guestLabel }}</span></span></button>
+<button onClick="{{ openLoc }}" aria-label="Search"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hg-ink)" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="M15.5 15.5L22 22"></path></svg></button>
 </div>
 <div style="display:flex;gap:10px;margin-top:14px">
 <button class="pill" onClick="{{ toggleSort }}" style="justify-content:space-between;padding:0 14px;{{ sortSt }}">{{ sortLabel }} <span aria-hidden="true">⌄</span></button>
-<button class="pill" onClick="{{ toggleMap }}" style="background:#F7A23F;border-color:#F7A23F;color:#2B1600;font-weight:700">{{ mapLabel }}</button>
+<button class="pill" onClick="{{ toggleMap }}" style="background:var(--hg-p);border-color:var(--hg-p);color:var(--hg-op);font-weight:700">{{ mapLabel }}</button>
 <button class="pill" onClick="{{ toggleTotal }}" style="flex:1.3;{{ totalSt }}">{{ cur }} Total Price</button>
 </div>
 <sc-if value="{{ sortOpen }}" hint-placeholder-val="{{ false }}">
-<div style="position:absolute;left:18px;top:204px;width:190px;background:#fff;border-radius:14px;box-shadow:0 10px 24px rgba(0,0,0,.2);padding:6px 0;z-index:30">
+<div style="position:absolute;left:18px;top:204px;width:190px;background:var(--hg-surf);border-radius:14px;box-shadow:0 10px 24px rgba(0,0,0,.2);padding:6px 0;z-index:30">
 <sc-for list="{{ sorts }}" as="o" hint-placeholder-count="6"><button onClick="{{ o.pick }}" style="display:block;width:100%;text-align:left;padding:11px 16px;font-size:15px;{{ o.st }}">{{ o.name }}</button></sc-for>
 </div>
 </sc-if>
@@ -123,154 +123,154 @@ button{cursor:pointer;background:none;border:none;padding:0}
 <sc-if value="{{ isList }}" hint-placeholder-val="{{ true }}">
 <div style="display:flex;gap:10px;padding:14px 18px 4px;overflow-x:auto">
 <sc-for list="{{ cats }}" as="c" hint-placeholder-count="5">
-<button onClick="{{ c.pick }}" style="width:109px;height:99px;flex-shrink:0;border-radius:14px;position:relative;overflow:hidden;{{ c.st }}"><span class="{{ c.pc }}" aria-hidden="true" style="width:100%;height:100%;;;display:flex;align-items:center;justify-content:center;background-color:#E4E4E4;flex-shrink:0"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#B5B5B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span><span style="position:absolute;left:6px;bottom:4px;color:#fff;font-size:17px;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.75)">{{ c.name }}</span></button>
+<button onClick="{{ c.pick }}" style="width:109px;height:99px;flex-shrink:0;border-radius:14px;position:relative;overflow:hidden;{{ c.st }}"><span class="{{ c.pc }}" aria-hidden="true" style="width:100%;height:100%;;;display:flex;align-items:center;justify-content:center;background-color:var(--hg-ph);flex-shrink:0"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--hg-icon)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span><span style="position:absolute;left:6px;bottom:4px;color:#fff;font-size:17px;font-weight:700;text-shadow:0 1px 4px rgba(0,0,0,.75)">{{ c.name }}</span></button>
 </sc-for>
 </div>
-<div style="padding:10px 22px 0;font-size:13px;color:#888;display:flex;justify-content:space-between"><span>{{ resultNote }}</span><sc-if value="{{ anyFilter }}" hint-placeholder-val="{{ false }}"><button onClick="{{ clearAll }}" style="color:#B35C00;font-weight:700;font-size:13px">Clear all</button></sc-if></div>
+<div style="padding:10px 22px 0;font-size:13px;color:var(--hg-mut);display:flex;justify-content:space-between"><span>{{ resultNote }}</span><sc-if value="{{ anyFilter }}" hint-placeholder-val="{{ false }}"><button onClick="{{ clearAll }}" style="color:var(--hg-link);font-weight:700;font-size:13px">Clear all</button></sc-if></div>
 <sc-for list="{{ results }}" as="l" hint-placeholder-count="2">
 <div style="position:relative;margin-top:14px">
 <button onClick="{{ l.open }}" style="display:block;width:100%;text-align:left">
-<div style="height:190px;border-radius:30px;overflow:hidden;position:relative;{{ l.cardSt }}"><span class="{{ l.pc }}" role="img" aria-label="{{ l.type }} in {{ l.city }}" style="width:100%;height:100%;;;display:flex;align-items:center;justify-content:center;background-color:#E4E4E4;flex-shrink:0"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#B5B5B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span>
+<div style="height:190px;border-radius:30px;overflow:hidden;position:relative;{{ l.cardSt }}"><span class="{{ l.pc }}" role="img" aria-label="{{ l.type }} in {{ l.city }}" style="width:100%;height:100%;;;display:flex;align-items:center;justify-content:center;background-color:var(--hg-ph);flex-shrink:0"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--hg-icon)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span>
 <span style="position:absolute;top:14px;left:16px;display:flex;gap:6px"><span class="badge" style="border:none">★ {{ l.rate }}</span><span class="tag" style="{{ l.tagSt }}">{{ l.tag }}</span></span></div>
-<div style="display:flex;justify-content:space-between;padding:12px 22px 2px"><div><div style="font-size:16px">{{ l.type }} in</div><div style="font-size:18px;font-weight:700">{{ l.city }}</div><div style="font-size:12px;color:#888">{{ l.dist }}</div></div>
-<div style="text-align:right;padding-top:8px"><div style="font-size:20px;font-weight:700">{{ l.priceLabel }}</div><div style="font-size:12px;color:#888">{{ l.priceSub }}</div></div></div>
+<div style="display:flex;justify-content:space-between;padding:12px 22px 2px"><div><div style="font-size:16px">{{ l.type }} in</div><div style="font-size:18px;font-weight:700">{{ l.city }}</div><div style="font-size:12px;color:var(--hg-mut)">{{ l.dist }}</div></div>
+<div style="text-align:right;padding-top:8px"><div style="font-size:20px;font-weight:700">{{ l.priceLabel }}</div><div style="font-size:12px;color:var(--hg-mut)">{{ l.priceSub }}</div></div></div>
 </button>
 <button onClick="{{ l.fav }}" aria-label="Save to favorites" style="position:absolute;top:6px;right:8px;width:44px;height:44px;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="{{ l.favFill }}" stroke="#fff" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 6-8 11-8 11z"></path></svg></button>
 </div>
 </sc-for>
 <sc-if value="{{ noResults }}" hint-placeholder-val="{{ false }}">
-<div style="text-align:center;padding:50px 30px"><div style="font-size:20px;font-weight:700">No stays match</div><p style="color:#888;font-size:15px">Try removing a filter or picking another city.</p><button class="cta" onClick="{{ clearAll }}">Clear filters</button></div>
+<div style="text-align:center;padding:50px 30px"><div style="font-size:20px;font-weight:700">No stays match</div><p style="color:var(--hg-mut);font-size:15px">Try removing a filter or picking another city.</p><button class="cta" onClick="{{ clearAll }}">Clear filters</button></div>
 </sc-if>
 
 </sc-if>
 
 <sc-if value="{{ isMap }}" hint-placeholder-val="{{ false }}">
 <div style="margin:14px 14px 0;height:560px;border-radius:24px;background:#E8ECE6;position:relative;overflow:hidden">
-<span style="position:absolute;left:0;right:0;top:150px;height:16px;background:#fff"></span><span style="position:absolute;top:0;bottom:0;left:190px;width:16px;background:#fff"></span><span style="position:absolute;left:-20px;right:-20px;top:350px;height:12px;background:#fff;transform:rotate(-14deg)"></span><span style="position:absolute;left:30px;top:200px;width:120px;height:110px;border-radius:24px;background:#CFE0C6"></span><span style="position:absolute;right:20px;top:20px;width:110px;height:90px;border-radius:24px;background:#C9DDEB"></span>
+<span style="position:absolute;left:0;right:0;top:150px;height:16px;background:var(--hg-surf)"></span><span style="position:absolute;top:0;bottom:0;left:190px;width:16px;background:var(--hg-surf)"></span><span style="position:absolute;left:-20px;right:-20px;top:350px;height:12px;background:var(--hg-surf);transform:rotate(-14deg)"></span><span style="position:absolute;left:30px;top:200px;width:120px;height:110px;border-radius:24px;background:#CFE0C6"></span><span style="position:absolute;right:20px;top:20px;width:110px;height:90px;border-radius:24px;background:#C9DDEB"></span>
 <sc-for list="{{ pins }}" as="p" hint-placeholder-count="3"><button onClick="{{ p.pick }}" style="position:absolute;font-weight:800;padding:7px 12px;border-radius:999px;font-size:14px;box-shadow:0 2px 6px rgba(0,0,0,.25);{{ p.st }}">{{ p.label }}</button></sc-for>
 <sc-if value="{{ mapCard }}" hint-placeholder-val="{{ false }}">
-<button onClick="{{ mapCard.open }}" style="position:absolute;left:12px;right:12px;bottom:12px;background:#fff;border-radius:18px;padding:10px;display:flex;gap:12px;align-items:center;box-shadow:0 4px 14px rgba(0,0,0,.18);text-align:left">
-<span class="{{ mapCard.pc }}" aria-hidden="true" style="width:80px;height:66px;border-radius:12px;;display:flex;align-items:center;justify-content:center;background-color:#E4E4E4;flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B5B5B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span>
-<span style="flex:1"><span style="display:block;font-size:13px">{{ mapCard.type }} in</span><b style="font-size:16px">{{ mapCard.city }}</b><span style="display:block;font-size:12px;color:#888">★ {{ mapCard.rate }} · {{ mapCard.tag }}</span></span><b style="font-size:17px">{{ mapCard.priceLabel }}</b></button>
+<button onClick="{{ mapCard.open }}" style="position:absolute;left:12px;right:12px;bottom:12px;background:var(--hg-surf);border-radius:18px;padding:10px;display:flex;gap:12px;align-items:center;box-shadow:0 4px 14px rgba(0,0,0,.18);text-align:left">
+<span class="{{ mapCard.pc }}" aria-hidden="true" style="width:80px;height:66px;border-radius:12px;;display:flex;align-items:center;justify-content:center;background-color:var(--hg-ph);flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hg-icon)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span>
+<span style="flex:1"><span style="display:block;font-size:13px">{{ mapCard.type }} in</span><b style="font-size:16px">{{ mapCard.city }}</b><span style="display:block;font-size:12px;color:var(--hg-mut)">★ {{ mapCard.rate }} · {{ mapCard.tag }}</span></span><b style="font-size:17px">{{ mapCard.priceLabel }}</b></button>
 </sc-if>
 </div>
 </sc-if>
 
 <sc-if value="{{ isFavs }}" hint-placeholder-val="{{ false }}">
-<div style="padding:60px 22px 10px"><h1 style="margin:0;font-size:28px">Favorites</h1><p style="margin:4px 0 0;color:#888">{{ favNote }}</p></div>
+<div style="padding:60px 22px 10px"><h1 style="margin:0;font-size:28px">Favorites</h1><p style="margin:4px 0 0;color:var(--hg-mut)">{{ favNote }}</p></div>
 <sc-for list="{{ favList }}" as="l" hint-placeholder-count="2">
-<div style="display:flex;gap:14px;align-items:center;margin:10px 18px;padding:10px;border:1.5px solid #E3E3E3;border-radius:20px">
-<button onClick="{{ l.open }}" style="display:flex;gap:14px;align-items:center;flex:1;text-align:left"><span class="{{ l.pc }}" aria-hidden="true" style="width:96px;height:80px;border-radius:14px;;display:flex;align-items:center;justify-content:center;background-color:#E4E4E4;flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B5B5B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span><span><span style="display:block;font-size:14px">{{ l.type }} in</span><b style="font-size:16px">{{ l.city }}</b><span style="display:block;font-size:13px;color:#888">★ {{ l.rate }} · {{ l.priceLabel }}</span></span></button>
-<button onClick="{{ l.fav }}" aria-label="Remove from favorites" style="width:44px;height:44px"><svg width="26" height="26" viewBox="0 0 24 24" fill="#F7A23F" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 6-8 11-8 11z"></path></svg></button>
+<div style="display:flex;gap:14px;align-items:center;margin:10px 18px;padding:10px;border:1.5px solid var(--hg-line);border-radius:20px">
+<button onClick="{{ l.open }}" style="display:flex;gap:14px;align-items:center;flex:1;text-align:left"><span class="{{ l.pc }}" aria-hidden="true" style="width:96px;height:80px;border-radius:14px;;display:flex;align-items:center;justify-content:center;background-color:var(--hg-ph);flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hg-icon)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span><span><span style="display:block;font-size:14px">{{ l.type }} in</span><b style="font-size:16px">{{ l.city }}</b><span style="display:block;font-size:13px;color:var(--hg-mut)">★ {{ l.rate }} · {{ l.priceLabel }}</span></span></button>
+<button onClick="{{ l.fav }}" aria-label="Remove from favorites" style="width:44px;height:44px"><svg width="26" height="26" viewBox="0 0 24 24" fill="var(--hg-p)" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 6-8 11-8 11z"></path></svg></button>
 </div>
 </sc-for>
-<sc-if value="{{ noFavs }}" hint-placeholder-val="{{ false }}"><div style="text-align:center;padding:60px 30px"><svg width="70" height="70" viewBox="0 0 24 24" fill="#E3E3E3" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 6-8 11-8 11z"></path></svg><p style="font-size:16px;color:#888">Tap the heart on any stay to save it here.</p><button class="cta" onClick="{{ goDiscover }}">Explore stays</button></div></sc-if>
+<sc-if value="{{ noFavs }}" hint-placeholder-val="{{ false }}"><div style="text-align:center;padding:60px 30px"><svg width="70" height="70" viewBox="0 0 24 24" fill="var(--hg-line)" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 6-8 11-8 11z"></path></svg><p style="font-size:16px;color:var(--hg-mut)">Tap the heart on any stay to save it here.</p><button class="cta" onClick="{{ goDiscover }}">Explore stays</button></div></sc-if>
 </sc-if>
 
 <sc-if value="{{ isInbox }}" hint-placeholder-val="{{ false }}">
 <div style="padding:60px 22px 10px"><h1 style="margin:0;font-size:28px">Inbox</h1></div>
 <sc-for list="{{ msgs }}" as="m" hint-placeholder-count="2">
-<button onClick="{{ m.open }}" style="display:flex;gap:14px;align-items:center;width:100%;padding:14px 22px;border-bottom:1px solid #EEE;text-align:left">
+<button onClick="{{ m.open }}" style="display:flex;gap:14px;align-items:center;width:100%;padding:14px 22px;border-bottom:1px solid var(--hg-line);text-align:left">
 <span style="width:48px;height:48px;border-radius:50%;background:{{ m.color }};color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:18px;flex-shrink:0">{{ m.init }}</span>
-<span style="flex:1;min-width:0"><span style="display:flex;justify-content:space-between"><b style="font-size:16px">{{ m.from }}</b><span style="font-size:12px;color:#888">{{ m.time }}</span></span><span style="display:block;font-size:14px;color:#777;white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ m.last }}</span></span>
-<sc-if value="{{ m.unread }}" hint-placeholder-val="{{ false }}"><span style="width:10px;height:10px;border-radius:50%;background:#F7A23F"></span></sc-if>
+<span style="flex:1;min-width:0"><span style="display:flex;justify-content:space-between"><b style="font-size:16px">{{ m.from }}</b><span style="font-size:12px;color:var(--hg-mut)">{{ m.time }}</span></span><span style="display:block;font-size:14px;color:var(--hg-mut);white-space:nowrap;overflow:hidden;text-overflow:ellipsis">{{ m.last }}</span></span>
+<sc-if value="{{ m.unread }}" hint-placeholder-val="{{ false }}"><span style="width:10px;height:10px;border-radius:50%;background:var(--hg-p)"></span></sc-if>
 </button>
 </sc-for>
 </sc-if>
 
 <sc-if value="{{ isThread }}" hint-placeholder-val="{{ false }}">
-<div style="padding:54px 18px 12px;display:flex;align-items:center;gap:12px;border-bottom:1px solid #EEE;position:sticky;top:0;background:#fff"><button onClick="{{ goInbox }}" aria-label="Back" style="width:44px;height:44px;font-size:26px">‹</button><b style="font-size:18px">{{ thread.from }}</b></div>
+<div style="padding:54px 18px 12px;display:flex;align-items:center;gap:12px;border-bottom:1px solid var(--hg-line);position:sticky;top:0;background:var(--hg-surf)"><button onClick="{{ goInbox }}" aria-label="Back" style="width:44px;height:44px;font-size:26px">‹</button><b style="font-size:18px">{{ thread.from }}</b></div>
 <div style="padding:16px;display:flex;flex-direction:column;gap:10px">
 <sc-for list="{{ thread.items }}" as="t" hint-placeholder-count="2"><div style="max-width:78%;padding:10px 14px;border-radius:18px;font-size:15px;line-height:1.45;{{ t.st }}">{{ t.text }}</div></sc-for>
 </div>
 </sc-if>
 
 <sc-if value="{{ isProfile }}" hint-placeholder-val="{{ false }}">
-<div style="padding:60px 22px 10px;display:flex;gap:16px;align-items:center"><span aria-hidden="true" style="width:70px;height:70px;border-radius:50%;background:#F7A23F;display:flex;align-items:flex-end;justify-content:center;overflow:hidden;flex-shrink:0"><svg width="56" height="56" viewBox="0 0 24 24" fill="#2B1600" style="margin-bottom:-4px"><circle cx="12" cy="8" r="5"></circle><path d="M2 24a10 8 0 0120 0z"></path></svg></span><div><h1 style="margin:0;font-size:26px">{{ profName }}</h1><div style="color:#888;font-size:14px">{{ profEmail }}</div></div></div>
+<div style="padding:60px 22px 10px;display:flex;gap:16px;align-items:center"><span aria-hidden="true" style="width:70px;height:70px;border-radius:50%;background:var(--hg-p);display:flex;align-items:flex-end;justify-content:center;overflow:hidden;flex-shrink:0"><svg width="56" height="56" viewBox="0 0 24 24" fill="var(--hg-op)" style="margin-bottom:-4px"><circle cx="12" cy="8" r="5"></circle><path d="M2 24a10 8 0 0120 0z"></path></svg></span><div><h1 style="margin:0;font-size:26px">{{ profName }}</h1><div style="color:var(--hg-mut);font-size:14px">{{ profEmail }}</div></div></div>
 <sc-if value="{{ notLogged }}" hint-placeholder-val="{{ false }}"><div style="padding:6px 22px"><button class="cta" style="width:100%" onClick="{{ openLogin }}">Log in or sign up</button></div></sc-if>
 <h2 style="margin:20px 22px 8px;font-size:20px">Your trips</h2>
 <sc-for list="{{ trips }}" as="b" hint-placeholder-count="1">
-<div style="margin:8px 18px;padding:12px;border:1.5px solid #E3E3E3;border-radius:18px;display:flex;gap:12px;align-items:center"><span class="{{ b.pc }}" aria-hidden="true" style="width:70px;height:60px;border-radius:12px;;display:flex;align-items:center;justify-content:center;background-color:#E4E4E4;flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B5B5B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span><div style="flex:1"><b>{{ b.city }}</b><div style="font-size:13px;color:#888">{{ b.dates }} · {{ b.guests }}</div><div style="font-size:12px;color:#1E8A45;font-weight:700">Confirmed · {{ b.code }}</div></div><b>{{ b.total }}</b></div>
+<div style="margin:8px 18px;padding:12px;border:1.5px solid var(--hg-line);border-radius:18px;display:flex;gap:12px;align-items:center"><span class="{{ b.pc }}" aria-hidden="true" style="width:70px;height:60px;border-radius:12px;;display:flex;align-items:center;justify-content:center;background-color:var(--hg-ph);flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hg-icon)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span><div style="flex:1"><b>{{ b.city }}</b><div style="font-size:13px;color:var(--hg-mut)">{{ b.dates }} · {{ b.guests }}</div><div style="font-size:12px;color:#1E8A45;font-weight:700">Confirmed · {{ b.code }}</div></div><b>{{ b.total }}</b></div>
 </sc-for>
-<sc-if value="{{ noTrips }}" hint-placeholder-val="{{ true }}"><p style="margin:0 22px;color:#888">No trips booked yet.</p></sc-if>
+<sc-if value="{{ noTrips }}" hint-placeholder-val="{{ true }}"><p style="margin:0 22px;color:var(--hg-mut)">No trips booked yet.</p></sc-if>
 <h2 style="margin:24px 22px 4px;font-size:20px">Settings</h2>
-<button onClick="{{ toggleCur }}" style="display:flex;justify-content:space-between;width:100%;padding:14px 22px;border-bottom:1px solid #EEE;font-size:16px"><span>Currency</span><b>{{ curName }}</b></button>
-<button onClick="{{ langToast }}" style="display:flex;justify-content:space-between;width:100%;padding:14px 22px;border-bottom:1px solid #EEE;font-size:16px"><span>Language</span><b>English</b></button>
-<button onClick="{{ notifToggle }}" style="display:flex;justify-content:space-between;width:100%;padding:14px 22px;border-bottom:1px solid #EEE;font-size:16px"><span>Notifications</span><b>{{ notifLabel }}</b></button>
+<button onClick="{{ toggleCur }}" style="display:flex;justify-content:space-between;width:100%;padding:14px 22px;border-bottom:1px solid var(--hg-line);font-size:16px"><span>Currency</span><b>{{ curName }}</b></button>
+<button onClick="{{ langToast }}" style="display:flex;justify-content:space-between;width:100%;padding:14px 22px;border-bottom:1px solid var(--hg-line);font-size:16px"><span>Language</span><b>English</b></button>
+<button onClick="{{ notifToggle }}" style="display:flex;justify-content:space-between;width:100%;padding:14px 22px;border-bottom:1px solid var(--hg-line);font-size:16px"><span>Notifications</span><b>{{ notifLabel }}</b></button>
 <sc-if value="{{ logged }}" hint-placeholder-val="{{ false }}"><button onClick="{{ logout }}" style="width:100%;padding:16px 22px;text-align:left;font-size:16px;color:#C0392B;font-weight:700">Log out</button></sc-if>
 
 </sc-if>
 
 <sc-if value="{{ isListing }}" hint-placeholder-val="{{ false }}">
-<div style="height:272px;border-radius:0 0 34px 34px;overflow:hidden;position:relative"><span class="{{ L.pc }}" role="img" aria-label="{{ L.type }} in {{ L.city }}" style="width:100%;height:100%;;;display:flex;align-items:center;justify-content:center;background-color:#E4E4E4;flex-shrink:0"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="#B5B5B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span>
-<button onClick="{{ backFromListing }}" aria-label="Back" style="position:absolute;top:50px;left:16px;width:44px;height:44px;border-radius:50%;background:#fff;font-size:24px">‹</button>
-<button onClick="{{ L.fav }}" aria-label="Save to favorites" style="position:absolute;top:50px;right:16px;width:44px;height:44px;border-radius:50%;background:#fff;display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="{{ L.favFillSolid }}" stroke="#444" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 6-8 11-8 11z"></path></svg></button></div>
+<div style="height:272px;border-radius:0 0 34px 34px;overflow:hidden;position:relative"><span class="{{ L.pc }}" role="img" aria-label="{{ L.type }} in {{ L.city }}" style="width:100%;height:100%;;;display:flex;align-items:center;justify-content:center;background-color:var(--hg-ph);flex-shrink:0"><svg width="48" height="48" viewBox="0 0 24 24" fill="none" stroke="var(--hg-icon)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span>
+<button onClick="{{ backFromListing }}" aria-label="Back" style="position:absolute;top:50px;left:16px;width:44px;height:44px;border-radius:50%;background:var(--hg-surf);font-size:24px">‹</button>
+<button onClick="{{ L.fav }}" aria-label="Save to favorites" style="position:absolute;top:50px;right:16px;width:44px;height:44px;border-radius:50%;background:var(--hg-surf);display:flex;align-items:center;justify-content:center"><svg width="24" height="24" viewBox="0 0 24 24" fill="{{ L.favFillSolid }}" stroke="var(--hg-ink)" stroke-width="1.6" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 6-8 11-8 11z"></path></svg></button></div>
 <div style="display:flex;gap:10px;justify-content:center;padding:14px 0 6px"><span class="badge">★ {{ L.rate }}</span><span class="badge">Free Wi-Fi</span><span class="tag" style="font-size:13px;padding:4px 10px">{{ L.tag }}</span></div>
 <p style="margin:8px 0 0;text-align:center;font-size:22px">Your {{ L.type }} in <b>{{ L.city }}</b></p>
 <div style="padding:0 24px">
 <h2 style="margin:18px 0 8px;font-size:22px">About your stay</h2><p style="margin:0;font-size:16px;line-height:1.55">{{ L.about }}</p>
 <h2 style="margin:20px 0 10px;font-size:22px">Amenities</h2><div style="display:flex;gap:8px;flex-wrap:wrap"><sc-for list="{{ L.amen }}" as="a" hint-placeholder-count="3"><span class="badge" style="font-size:14px;padding:6px 12px">{{ a.name }}</span></sc-for></div>
-<h2 style="margin:22px 0 10px;font-size:22px">Location</h2><div style="height:150px;border-radius:20px;background:#E7E9EE;position:relative;overflow:hidden"><span style="position:absolute;left:0;right:0;top:60px;height:12px;background:#fff"></span><span style="position:absolute;top:0;bottom:0;left:170px;width:12px;background:#fff"></span><span style="position:absolute;left:160px;top:50px;width:32px;height:32px;border-radius:50%;background:#F7A23F;border:4px solid #fff"></span><span style="position:absolute;left:12px;bottom:10px;background:#fff;border-radius:8px;padding:4px 10px;font-size:13px;font-weight:700">{{ L.near }}</span></div>
+<h2 style="margin:22px 0 10px;font-size:22px">Location</h2><div style="height:150px;border-radius:20px;background:#E7E9EE;position:relative;overflow:hidden"><span style="position:absolute;left:0;right:0;top:60px;height:12px;background:var(--hg-surf)"></span><span style="position:absolute;top:0;bottom:0;left:170px;width:12px;background:var(--hg-surf)"></span><span style="position:absolute;left:160px;top:50px;width:32px;height:32px;border-radius:50%;background:var(--hg-p);border:4px solid #fff"></span><span style="position:absolute;left:12px;bottom:10px;background:var(--hg-surf);border-radius:8px;padding:4px 10px;font-size:13px;font-weight:700">{{ L.near }}</span></div>
 <h2 style="margin:22px 0 10px;font-size:22px">Reviews · {{ L.reviews }}</h2>
 <div style="display:flex;gap:8px;flex-wrap:wrap"><sc-for list="{{ revTabs }}" as="r" hint-placeholder-count="3"><button onClick="{{ r.pick }}" class="chip" style="height:32px;{{ r.st }}">{{ r.name }}</button></sc-for></div>
 <sc-for list="{{ L.revs }}" as="r" hint-placeholder-count="2">
-<div style="background:#FDEBD3;border-radius:20px;padding:16px;margin-top:12px"><div style="display:flex;justify-content:space-between"><b>{{ r.name }}</b><span style="color:#E8A317">{{ r.stars }}</span></div><div style="font-size:13px;color:#888">{{ r.when }}</div><p style="margin:8px 0 0;font-size:15px;line-height:1.5">{{ r.text }}</p></div>
+<div style="background:var(--hg-tint);border-radius:20px;padding:16px;margin-top:12px"><div style="display:flex;justify-content:space-between"><b>{{ r.name }}</b><span style="color:#E8A317">{{ r.stars }}</span></div><div style="font-size:13px;color:var(--hg-mut)">{{ r.when }}</div><p style="margin:8px 0 0;font-size:15px;line-height:1.5">{{ r.text }}</p></div>
 </sc-for>
 </div>
 <div style="height:12px"></div>
-<div style="position:sticky;bottom:0;background:#444;color:#fff;border-radius:24px 24px 0 0;padding:16px 18px 16px;display:flex;justify-content:space-between;align-items:center">
+<div style="position: sticky; bottom: -2px; background: var(--hg-dk); color: #fff; border-radius: 24px 24px 0 0; padding: 16px 18px 16px; display: flex; justify-content: space-between; align-items: center">
 <div><div style="font-size:14px">{{ footDates }}</div><div style="font-size:22px;font-weight:800">{{ footPrice }} <span style="font-size:14px;font-weight:400">{{ footSub }}</span></div><div style="font-size:12px">{{ footNote }}</div></div>
 <button class="cta" style="width:130px" onClick="{{ reserve }}">Reserve</button></div>
 </sc-if>
 
 <sc-if value="{{ isBooking }}" hint-placeholder-val="{{ false }}">
-<div style="background:#F7A23F;padding:28px 24px 10px;display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#2B1600"><button onClick="{{ toggleCur }}" style="font-weight:700;color:#2B1600">文A &nbsp;•&nbsp; {{ cur }}</button><span>{{ hello }}</span></div>
-<div style="padding:18px 24px 10px;display:flex;gap:18px;align-items:center;position:relative"><span class="{{ L.pc }}" aria-hidden="true" style="width:118px;height:104px;border-radius:14px;;display:flex;align-items:center;justify-content:center;background-color:#E4E4E4;flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B5B5B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span><div style="font-size:16px;line-height:1.55">{{ L.type }} in <b>{{ L.city }}</b><br>{{ dateShort }}<br>{{ guestLabel }}<br><b style="font-size:14px">{{ bookName }}</b></div>
-<button onClick="{{ backToListing }}" aria-label="Close" style="position:absolute;right:14px;top:6px;width:40px;height:40px"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff" stroke="#8A8A8A" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M8 8l8 8M16 8l-8 8"></path></svg></button></div>
+<div style="background:var(--hg-p);padding:28px 24px 10px;display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--hg-op)"><button onClick="{{ toggleCur }}" style="font-weight:700;color:var(--hg-op)">文A &nbsp;•&nbsp; {{ cur }}</button><span>{{ hello }}</span></div>
+<div style="padding:18px 24px 10px;display:flex;gap:18px;align-items:center;position:relative"><span class="{{ L.pc }}" aria-hidden="true" style="width:118px;height:104px;border-radius:14px;;display:flex;align-items:center;justify-content:center;background-color:var(--hg-ph);flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hg-icon)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span><div style="font-size:16px;line-height:1.55">{{ L.type }} in <b>{{ L.city }}</b><br>{{ dateShort }}<br>{{ guestLabel }}<br><b style="font-size:14px">{{ bookName }}</b></div>
+<button onClick="{{ backToListing }}" aria-label="Close" style="position:absolute;right:14px;top:6px;width:40px;height:40px"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff" stroke="var(--hg-acc)" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M8 8l8 8M16 8l-8 8"></path></svg></button></div>
 <sc-if value="{{ isGuestBook }}" hint-placeholder-val="{{ false }}">
-<div style="margin:6px 16px 0;border:1.5px solid #CFCFCF;border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:10px">
-<div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:17px">Your details</b><button onClick="{{ loginFromBooking }}" style="color:#B35C00;font-weight:700;font-size:14px;text-decoration:underline">Log in instead</button></div>
-<input class="field" aria-label="Full name" placeholder="Full name" value="{{ gName }}" onChange="{{ onGName }}" style="color:#444">
-<input class="field" type="email" aria-label="E-Mail" placeholder="E-mail for your confirmation" value="{{ gEmail }}" onChange="{{ onGEmail }}" style="color:#444">
-<input class="field" type="tel" aria-label="Phone" placeholder="Phone (optional)" value="{{ gPhone }}" onChange="{{ onGPhone }}" style="color:#444">
-<p style="margin:0;font-size:12px;color:#888">Booking as a guest — no account needed. You can create one later to see your trips.</p>
+<div style="margin:6px 16px 0;border:1.5px solid var(--hg-line);border-radius:18px;padding:14px 16px;display:flex;flex-direction:column;gap:10px">
+<div style="display:flex;justify-content:space-between;align-items:center"><b style="font-size:17px">Your details</b><button onClick="{{ loginFromBooking }}" style="color:var(--hg-link);font-weight:700;font-size:14px;text-decoration:underline">Log in instead</button></div>
+<input class="field" aria-label="Full name" placeholder="Full name" value="{{ gName }}" onChange="{{ onGName }}" style="color:var(--hg-ink)">
+<input class="field" type="email" aria-label="E-Mail" placeholder="E-mail for your confirmation" value="{{ gEmail }}" onChange="{{ onGEmail }}" style="color:var(--hg-ink)">
+<input class="field" type="tel" aria-label="Phone" placeholder="Phone (optional)" value="{{ gPhone }}" onChange="{{ onGPhone }}" style="color:var(--hg-ink)">
+<p style="margin:0;font-size:12px;color:var(--hg-mut)">Booking as a guest — no account needed. You can create one later to see your trips.</p>
 </div>
 </sc-if>
 <h2 class="h2" style="margin-top:10px">Payment Amount</h2>
-<div style="padding:10px 30px"><div class="row"><span>{{ nights }} x Nights</span><span>{{ bSub }}</span></div><div class="row"><span>Fees</span><span>{{ bFees }}</span></div><div class="row"><span>Taxes</span><span>{{ bTax }}</span></div><div class="row" style="font-weight:800;border-top:1px solid #DDD;margin-top:4px;padding-top:6px"><span>Total</span><span>{{ bTotal }}</span></div></div>
+<div style="padding:10px 30px"><div class="row"><span>{{ nights }} x Nights</span><span>{{ bSub }}</span></div><div class="row"><span>Fees</span><span>{{ bFees }}</span></div><div class="row"><span>Taxes</span><span>{{ bTax }}</span></div><div class="row" style="font-weight:800;border-top:1px solid var(--hg-line);margin-top:4px;padding-top:6px"><span>Total</span><span>{{ bTotal }}</span></div></div>
 <h2 class="h2" style="margin:12px 0 8px">Rules &amp; Policies</h2>
 <div style="padding:0 30px;font-size:15px;line-height:1.65"><b>Check-in / Check-out</b><br>• Check-in: After 3:00 PM<br>• Check-out: Before 11:00 AM<br><b>House Rules</b><br>• No smoking · Quiet hours 10 PM – 7 AM<br><b>Cancellation Policy</b><br>• Free cancellation until {{ cancelBy }}</div>
 <h2 class="h2" style="margin:18px 0 8px">When to pay</h2>
 <div style="display:flex;gap:10px;padding:0 16px">
-<button onClick="{{ payNow }}" style="flex:1;border-radius:16px;padding:12px;text-align:left;border:2px solid #DDD;{{ payNowSt }}"><b style="display:block">Pay now</b><span style="font-size:13px">{{ bTotal }} today</span></button>
-<button onClick="{{ payLaterOn }}" style="flex:1;border-radius:16px;padding:12px;text-align:left;border:2px solid #DDD;{{ payLaterSt }}"><b style="display:block">Pay later</b><span style="font-size:13px">{{ cur }}0 today · charged {{ cancelBy }}</span></button>
+<button onClick="{{ payNow }}" style="flex:1;border-radius:16px;padding:12px;text-align:left;border:2px solid var(--hg-line);{{ payNowSt }}"><b style="display:block">Pay now</b><span style="font-size:13px">{{ bTotal }} today</span></button>
+<button onClick="{{ payLaterOn }}" style="flex:1;border-radius:16px;padding:12px;text-align:left;border:2px solid var(--hg-line);{{ payLaterSt }}"><b style="display:block">Pay later</b><span style="font-size:13px">{{ cur }}0 today · charged {{ cancelBy }}</span></button>
 </div>
 <h2 class="h2" style="margin:18px 0 4px">Make a Payment</h2><p style="margin:0 26px 8px;font-size:15px">Choose your payment method:</p>
 <div style="margin:0 16px;display:flex;flex-direction:column;gap:12px">
 <div class="dark" style="{{ m0 }}">
-<button onClick="{{ pickCard }}" style="display:flex;justify-content:space-between;align-items:center;width:100%;color:#fff;font-weight:700"><span style="display:flex;gap:12px;align-items:center"><span style="width:16px;height:16px;border-radius:50%;border:2px solid #fff;{{ r0 }}"></span>Credit Card</span><span style="font-size:11px;background:#fff;color:#1A1F71;padding:3px 6px;border-radius:4px">VISA · MC · AMEX</span></button>
+<button onClick="{{ pickCard }}" style="display:flex;justify-content:space-between;align-items:center;width:100%;color:#fff;font-weight:700"><span style="display:flex;gap:12px;align-items:center"><span style="width:16px;height:16px;border-radius:50%;border:2px solid #fff;{{ r0 }}"></span>Credit Card</span><span style="font-size:11px;background:var(--hg-surf);color:#1A1F71;padding:3px 6px;border-radius:4px">VISA · MC · AMEX</span></button>
 <sc-if value="{{ isCard }}" hint-placeholder-val="{{ true }}">
 <div style="display:flex;flex-direction:column;gap:10px;margin-top:14px">
-<sc-for list="{{ cards }}" as="c" hint-placeholder-count="2"><button onClick="{{ c.pick }}" style="background:#8A8A8A;border-radius:14px;padding:12px;display:flex;gap:14px;align-items:center;color:#fff;text-align:left;{{ c.st }}"><span style="width:40px;height:30px;border-radius:6px;background:#E9A86A"></span><span>{{ c.name }}<br><small style="font-weight:400">{{ c.num }}</small></span></button></sc-for>
-<button onClick="{{ toggleAddCard }}" style="color:#F7A23F;font-size:14px;font-weight:700">+ &nbsp;Add new card</button>
+<sc-for list="{{ cards }}" as="c" hint-placeholder-count="2"><button onClick="{{ c.pick }}" style="background:var(--hg-acc);border-radius:14px;padding:12px;display:flex;gap:14px;align-items:center;color:#fff;text-align:left;{{ c.st }}"><span style="width:40px;height:30px;border-radius:6px;background:var(--hg-tint2)"></span><span>{{ c.name }}<br><small style="font-weight:400">{{ c.num }}</small></span></button></sc-for>
+<button onClick="{{ toggleAddCard }}" style="color:var(--hg-p);font-size:14px;font-weight:700">+ &nbsp;Add new card</button>
 <sc-if value="{{ addCard }}" hint-placeholder-val="{{ false }}">
-<div style="display:flex;flex-direction:column;gap:8px"><input class="field" aria-label="Card number" placeholder="Card number" value="{{ cardNum }}" onChange="{{ onCardNum }}" style="color:#444"><div style="display:flex;gap:8px"><input class="field" aria-label="Expiry" placeholder="MM/YY" style="color:#444"><input class="field" aria-label="CVC" placeholder="CVC" style="color:#444"></div></div>
+<div style="display:flex;flex-direction:column;gap:8px"><input class="field" aria-label="Card number" placeholder="Card number" value="{{ cardNum }}" onChange="{{ onCardNum }}" style="color:var(--hg-ink)"><div style="display:flex;gap:8px"><input class="field" aria-label="Expiry" placeholder="MM/YY" style="color:var(--hg-ink)"><input class="field" aria-label="CVC" placeholder="CVC" style="color:var(--hg-ink)"></div></div>
 </sc-if>
 <label style="display:flex;gap:10px;font-size:13px;font-weight:400;align-items:center"><input type="checkbox" checked="{{ billing }}" onChange="{{ toggleBilling }}">My billing address is the same as my residential address</label>
 </div>
 </sc-if>
 </div>
-<button class="dark" onClick="{{ pickApple }}" style="display:flex;justify-content:space-between;align-items:center;{{ m1 }}"><span style="display:flex;gap:12px;align-items:center"><span style="width:16px;height:16px;border-radius:50%;border:2px solid #fff;{{ r1 }}"></span>Apple Pay</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true" style="display:block"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg></button>
+<button class="dark" onClick="{{ pickApple }}" style="display:flex;justify-content:space-between;align-items:center;{{ m1 }}"><span style="display:flex;gap:12px;align-items:center"><span style="width:16px;height:16px;border-radius:50%;border:2px solid #fff;{{ r1 }}"></span>Apple Pay</span><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true" style="display:block"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"></path></svg></button>
 <button class="dark" onClick="{{ pickPaypal }}" style="display:flex;justify-content:space-between;align-items:center;{{ m2 }}"><span style="display:flex;gap:12px;align-items:center"><span style="width:16px;height:16px;border-radius:50%;border:2px solid #fff;{{ r2 }}"></span>PayPal</span><b style="font-size:20px;font-style:italic">P</b></button>
 </div>
 <div style="text-align:center;padding:22px 0 16px"><button class="cta" style="width:300px" onClick="{{ book }}">{{ bookLabel }}</button></div>
 </sc-if>
 
 <sc-if value="{{ isConfirm }}" hint-placeholder-val="{{ false }}">
-<div style="background:#F7A23F;padding:28px 24px 10px;display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#2B1600"><button onClick="{{ toggleCur }}" style="font-weight:700;color:#2B1600">文A &nbsp;•&nbsp; {{ cur }}</button><span>{{ hello }}</span></div>
-<div style="padding:30px 30px 10px"><div style="border:5px solid #F7A23F;border-radius:16px;padding:16px;display:flex;align-items:center;gap:14px;color:#1E8A45;font-size:23px;font-weight:800"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1E8A45" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M7 12.5l3.2 3L17 9"></path></svg>Booking Confirmed!</div>
-<p style="text-align:center;margin:10px 0 0;font-size:14px;color:#888">Booking code <b style="color:#444">{{ lastCode }}</b> · receipt sent to {{ confEmail }}</p></div>
-<div style="padding:12px 24px 8px;display:flex;gap:18px;align-items:center"><span class="{{ L.pc }}" aria-hidden="true" style="width:112px;height:100px;border-radius:14px;;display:flex;align-items:center;justify-content:center;background-color:#E4E4E4;flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#B5B5B5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span><div style="font-size:16px;line-height:1.55">{{ L.type }} in <b>{{ L.city }}</b><br>{{ dateShort }}<br>{{ guestLabel }}<br><b>{{ lastTotal }}</b> <span style="font-size:13px">{{ lastPayNote }}</span></div></div>
+<div style="background:var(--hg-p);padding:28px 24px 10px;display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--hg-op)"><button onClick="{{ toggleCur }}" style="font-weight:700;color:var(--hg-op)">文A &nbsp;•&nbsp; {{ cur }}</button><span>{{ hello }}</span></div>
+<div style="padding:30px 30px 10px"><div style="border:5px solid var(--hg-p);border-radius:16px;padding:16px;display:flex;align-items:center;gap:14px;color:#1E8A45;font-size:23px;font-weight:800"><svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="#1E8A45" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M7 12.5l3.2 3L17 9"></path></svg>Booking Confirmed!</div>
+<p style="text-align:center;margin:10px 0 0;font-size:14px;color:var(--hg-mut)">Booking code <b style="color:var(--hg-ink)">{{ lastCode }}</b> · receipt sent to {{ confEmail }}</p></div>
+<div style="padding:12px 24px 8px;display:flex;gap:18px;align-items:center"><span class="{{ L.pc }}" aria-hidden="true" style="width:112px;height:100px;border-radius:14px;;display:flex;align-items:center;justify-content:center;background-color:var(--hg-ph);flex-shrink:0"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hg-icon)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11l9-7 9 7"></path><path d="M5 10v10h14V10"></path><path d="M10 20v-5h4v5"></path></svg></span><div style="font-size:16px;line-height:1.55">{{ L.type }} in <b>{{ L.city }}</b><br>{{ dateShort }}<br>{{ guestLabel }}<br><b>{{ lastTotal }}</b> <span style="font-size:13px">{{ lastPayNote }}</span></div></div>
 <h2 class="h2" style="margin:14px 0 8px">Reminders</h2>
 <div style="padding:0 30px;font-size:15px;line-height:1.65"><b>Check-in / Check-out</b><br>• Check-in: After 3:00 PM<br>• Check-out: Before 11:00 AM<br><b>Cancellation Policy</b><br>• Free cancellation until {{ cancelBy }}</div>
 <div style="display:flex;gap:10px;padding:20px 16px 0"><button class="chip" style="flex:1;justify-content:center" onClick="{{ calToast }}">Add to Calendar</button><button class="chip" style="flex:1;justify-content:center" onClick="{{ openHostThread }}">Message host</button></div>
@@ -279,74 +279,74 @@ button{cursor:pointer;background:none;border:none;padding:0}
 </main>
 
 <sc-if value="{{ showNav }}" hint-placeholder-val="{{ true }}">
-<nav style="display:flex;justify-content:space-around;padding:12px 0 28px;border-top:1px solid #E2E2E2;background:#fff;position:absolute;left:0;right:0;bottom:0;z-index:15">
+<nav style="display:flex;justify-content:space-around;padding:12px 0 28px;border-top:1px solid var(--hg-line);background:var(--hg-surf);position:absolute;left:0;right:0;bottom:0;z-index:15">
 <button class="navb" onClick="{{ goDiscover }}" style="color:{{ c0 }}"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M5 8c3 1 4 3 3 5s1 4 3 5M14 3c0 3 3 3 4 5s3 3 3 4" stroke="#fff" stroke-width="2" fill="none"></path></svg>Discover</button>
-<button class="navb" onClick="{{ goFavs }}" style="color:{{ c1 }}"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 6-8 11-8 11z"></path><path d="M12 9v6M9 12h6" stroke="#fff" stroke-width="2"></path></svg>Favorites</button>
-<button class="navb" onClick="{{ goInbox }}" style="color:{{ c2 }};position:relative"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4h18v12H9l-6 5z"></path><circle cx="8" cy="10" r="1.3" fill="#fff"></circle><circle cx="12" cy="10" r="1.3" fill="#fff"></circle><circle cx="16" cy="10" r="1.3" fill="#fff"></circle></svg>Inbox<sc-if value="{{ unread }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;top:-4px;right:10px;background:#F7A23F;color:#2B1600;font-size:11px;border-radius:9px;padding:0 6px">{{ unread }}</span></sc-if></button>
+<button class="navb" onClick="{{ goFavs }}" style="color:{{ c1 }};position:relative"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 21s-8-5-8-11a4.5 4.5 0 018-3 4.5 4.5 0 018 3c0 6-8 11-8 11z"></path><path d="M12 9v6M9 12h6" stroke="#fff" stroke-width="2"></path></svg>Favorites<sc-if value="{{ favCount }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;top:-4px;right:10px;background:var(--hg-p);color:var(--hg-op);font-size:11px;border-radius:9px;padding:0 6px">{{ favCount }}</span></sc-if></button>
+<button class="navb" onClick="{{ goInbox }}" style="color:{{ c2 }};position:relative"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M3 4h18v12H9l-6 5z"></path><circle cx="8" cy="10" r="1.3" fill="#fff"></circle><circle cx="12" cy="10" r="1.3" fill="#fff"></circle><circle cx="16" cy="10" r="1.3" fill="#fff"></circle></svg>Inbox<sc-if value="{{ unread }}" hint-placeholder-val="{{ false }}"><span style="position:absolute;top:-4px;right:10px;background:var(--hg-p);color:var(--hg-op);font-size:11px;border-radius:9px;padding:0 6px">{{ unread }}</span></sc-if></button>
 <button class="navb" onClick="{{ goProfile }}" style="color:{{ c3 }}"><svg width="32" height="32" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><circle cx="12" cy="7.5" r="4.5"></circle><path d="M3 22a9 7 0 0118 0z"></path></svg>Profile</button>
 </nav>
 </sc-if>
 
 <sc-if value="{{ isThread }}" hint-placeholder-val="{{ false }}">
-<div style="display:flex;gap:10px;padding:12px 14px;border-top:1px solid #EEE;background:#fff;margin-bottom:96px"><input class="field" aria-label="Message" placeholder="Write a message…" value="{{ reply }}" onChange="{{ onReply }}" style="color:#444;height:46px;border-radius:23px"><button onClick="{{ sendReply }}" class="cta" style="height:46px;padding:0 18px;font-size:15px">Send</button></div>
+<div style="display:flex;gap:10px;padding:12px 14px;border-top:1px solid var(--hg-line);background:var(--hg-surf);margin-bottom:96px"><input class="field" aria-label="Message" placeholder="Write a message…" value="{{ reply }}" onChange="{{ onReply }}" style="color:var(--hg-ink);height:46px;border-radius:23px"><button onClick="{{ sendReply }}" class="cta" style="height:46px;padding:0 18px;font-size:15px">Send</button></div>
 </sc-if>
 
 <sc-if value="{{ panelOpen }}" hint-placeholder-val="{{ false }}">
 <button class="{{ bdCls }}" onClick="{{ closePanel }}" aria-label="Close search" style="position:absolute;inset:0;background:rgba(255,255,255,.45);backdrop-filter:blur(6px);z-index:19;border:none"></button>
 <div class="sheet {{ ddCls }}" style="top:0;max-height:100%;overflow-y:auto;border-radius:0 0 28px 28px;box-shadow:0 10px 26px rgba(0,0,0,.18);padding-bottom:18px">
-<div style="padding:44px 18px 0"><div style="display:flex;justify-content:space-between;align-items:center;font-size:15px;color:#888;padding:0 6px 10px"><b>文A &nbsp;•&nbsp; {{ cur }}</b><span>{{ hello }}</span></div>
-<sc-if value="{{ pNotLoc }}" hint-placeholder-val="{{ false }}"><button onClick="{{ toLoc }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;height:58px;border-radius:30px;border:2px solid #777;padding:0 16px;box-shadow:0 3px 8px rgba(0,0,0,.15)"><svg width="28" height="24" viewBox="0 0 26 22" fill="none" stroke="#444" stroke-width="2.2" aria-hidden="true"><path d="M2 5h22M2 11h22M2 17h22"></path><circle cx="8" cy="5" r="2.5" fill="#fff"></circle><circle cx="17" cy="11" r="2.5" fill="#fff"></circle><circle cx="8" cy="17" r="2.5" fill="#fff"></circle></svg><span style="display:flex;flex-direction:column;align-items:center"><span style="font-size:20px">{{ locOrAny }}</span><span style="font-size:12px;color:#888">{{ dateLabel }} <span style="color:#F7A23F">•</span> {{ guestLabel }}</span></span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="M15.5 15.5L22 22"></path></svg></button></sc-if>
+<div style="padding:44px 18px 0"><div style="display:flex;justify-content:space-between;align-items:center;font-size:15px;color:var(--hg-mut);padding:0 6px 10px"><b>文A &nbsp;•&nbsp; {{ cur }}</b><span>{{ hello }}</span></div>
+<sc-if value="{{ pNotLoc }}" hint-placeholder-val="{{ false }}"><button onClick="{{ toLoc }}" style="width:100%;display:flex;align-items:center;justify-content:space-between;height:58px;border-radius:30px;border:2px solid var(--hg-mut);padding:0 16px;box-shadow:0 3px 8px rgba(0,0,0,.15)"><svg width="28" height="24" viewBox="0 0 26 22" fill="none" stroke="var(--hg-ink)" stroke-width="2.2" aria-hidden="true"><path d="M2 5h22M2 11h22M2 17h22"></path><circle cx="8" cy="5" r="2.5" fill="#fff"></circle><circle cx="17" cy="11" r="2.5" fill="#fff"></circle><circle cx="8" cy="17" r="2.5" fill="#fff"></circle></svg><span style="display:flex;flex-direction:column;align-items:center"><span style="font-size:20px">{{ locOrAny }}</span><span style="font-size:12px;color:var(--hg-mut)">{{ dateLabel }} <span style="color:var(--hg-p)">•</span> {{ guestLabel }}</span></span><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="var(--hg-ink)" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="M15.5 15.5L22 22"></path></svg></button></sc-if>
 </div>
 
 <sc-if value="{{ pLoc }}" hint-placeholder-val="{{ true }}">
 <div class="step-in">
-<div style="padding:0 18px"><div style="display:flex;align-items:center;gap:12px;height:58px;border-radius:30px;border:2px solid #F7A23F;padding:0 16px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#444" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="M15.5 15.5L22 22"></path></svg><input aria-label="Where to?" placeholder="Where to?" value="{{ locQ }}" onChange="{{ onLocQ }}" style="border:none;outline:none;font-size:19px;flex:1"></div>
+<div style="padding:0 18px"><div style="display:flex;align-items:center;gap:12px;height:58px;border-radius:30px;border:2px solid var(--hg-p);padding:0 16px;background:var(--hg-field, var(--hg-surf));box-shadow:0 3px 10px rgba(0,0,0,.12)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--hg-ink)" stroke-width="2.4" aria-hidden="true"><circle cx="10" cy="10" r="7"></circle><path d="M15.5 15.5L22 22"></path></svg><input class="locq" aria-label="Where to?" placeholder="Where to?" value="{{ locQ }}" onChange="{{ onLocQ }}" style="border:none;outline:none;font-size:19px;font-family:inherit;flex:1;min-width:0;height:100%;background:transparent;color:var(--hg-ink)"></div>
 <sc-if value="{{ showBrowse }}" hint-placeholder-val="{{ true }}">
-<div style="display:flex;gap:12px;justify-content:center;margin-top:18px"><sc-for list="{{ browseTiles }}" as="t" hint-placeholder-count="3"><button onClick="{{ t.pick }}" style="width:108px;height:200px;border-radius:14px;border:1.5px solid #8A8A8A;overflow:hidden;position:relative;padding:0"><span class="{{ t.pc }}" style="position:absolute;inset:0"></span><span style="position:absolute;left:6px;bottom:4px;color:#fff;font-size:17px;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.75)">{{ t.name }}</span></button></sc-for></div>
+<div style="display:flex;gap:12px;justify-content:center;margin-top:18px"><sc-for list="{{ browseTiles }}" as="t" hint-placeholder-count="3"><button onClick="{{ t.pick }}" style="width:108px;height:200px;border-radius:14px;border:1.5px solid var(--hg-acc);overflow:hidden;position:relative;padding:0"><span class="{{ t.pc }}" style="position:absolute;inset:0"></span><span style="position:absolute;left:6px;bottom:4px;color:#fff;font-size:17px;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.75)">{{ t.name }}</span></button></sc-for></div>
 <div style="font-size:18px;margin:18px 2px 8px">Top Cities</div>
 <div style="display:flex;gap:10px;overflow-x:auto;margin:0 -18px;padding:0 18px 4px"><sc-for list="{{ topCities }}" as="c" hint-placeholder-count="7"><button onClick="{{ c.pick }}" style="width:110px;height:100px;flex-shrink:0;border-radius:14px;overflow:hidden;position:relative;padding:0;{{ c.st }}"><span class="{{ c.pc }}" style="position:absolute;inset:0"></span><span style="position:absolute;left:6px;bottom:4px;color:#fff;font-size:16px;font-weight:600;text-shadow:0 1px 4px rgba(0,0,0,.75)">{{ c.name }}</span></button></sc-for></div>
 </sc-if>
 <sc-if value="{{ showList }}" hint-placeholder-val="{{ false }}">
-<sc-if value="{{ hasBack }}" hint-placeholder-val="{{ false }}"><button onClick="{{ goBack }}" style="margin-top:14px;color:#B35C00;font-weight:700;font-size:14px;height:32px">{{ backLabel }}</button></sc-if>
-<div style="font-size:13px;color:#888;font-weight:700;margin:12px 4px 4px">{{ sugTitle }}</div>
-<sc-for list="{{ sugg }}" as="s" hint-placeholder-count="5"><button onClick="{{ s.pick }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:12px 6px;font-size:16px;border-bottom:1px solid #EEE;text-align:left;{{ s.st }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="#888" stroke-width="2" aria-hidden="true"><path d="M12 22s7-7 7-12a7 7 0 00-14 0c0 5 7 12 7 12z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>{{ s.name }}<span style="margin-left:auto;font-size:12px;color:#888">{{ s.count }}</span></button></sc-for>
-<button onClick="{{ anywhere }}" style="margin-top:12px;color:#B35C00;font-weight:700;font-size:15px">I'm flexible — search anywhere</button>
+<sc-if value="{{ hasBack }}" hint-placeholder-val="{{ false }}"><button onClick="{{ goBack }}" style="margin-top:14px;color:var(--hg-link);font-weight:700;font-size:14px;height:32px">{{ backLabel }}</button></sc-if>
+<div style="font-size:13px;color:var(--hg-mut);font-weight:700;margin:12px 4px 4px">{{ sugTitle }}</div>
+<sc-for list="{{ sugg }}" as="s" hint-placeholder-count="5"><button onClick="{{ s.pick }}" style="display:flex;align-items:center;gap:12px;width:100%;padding:12px 6px;font-size:16px;border-bottom:1px solid var(--hg-line);text-align:left;{{ s.st }}"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--hg-mut)" stroke-width="2" aria-hidden="true"><path d="M12 22s7-7 7-12a7 7 0 00-14 0c0 5 7 12 7 12z"></path><circle cx="12" cy="10" r="2.5"></circle></svg>{{ s.name }}<span style="margin-left:auto;font-size:12px;color:var(--hg-mut)">{{ s.count }}</span></button></sc-for>
+<button onClick="{{ anywhere }}" style="margin-top:12px;color:var(--hg-link);font-weight:700;font-size:15px">I'm flexible — search anywhere</button>
 </sc-if>
-<div style="text-align:center;margin-top:10px"><button onClick="{{ closePanel }}" aria-label="Collapse search" style="width:56px;height:36px"><svg width="40" height="22" viewBox="0 0 40 22" fill="none" stroke="#8A8A8A" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18L20 4l16 14"></path></svg></button></div>
+<div style="text-align:center;margin-top:10px"><button onClick="{{ closePanel }}" aria-label="Collapse search" style="width:56px;height:36px"><svg width="40" height="22" viewBox="0 0 40 22" fill="none" stroke="var(--hg-acc)" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 18L20 4l16 14"></path></svg></button></div>
 </div>
 </div>
 </sc-if>
 
 <sc-if value="{{ pDates }}" hint-placeholder-val="{{ false }}">
 <div class="step-in">
-<div style="margin:10px 16px 0;border:1.5px solid #CFCFCF;border-radius:16px;padding:0 14px 12px">
+<div style="margin:10px 16px 0;border:1.5px solid var(--hg-line);border-radius:16px;padding:0 14px 12px">
 <div style="display:flex;justify-content:center;gap:24px;margin-top:-1px"><button onClick="{{ calTab }}" style="padding:7px 18px;border-radius:0 0 10px 10px;font-size:16px;{{ calTabSt }}">Calendar</button><button onClick="{{ flexTab }}" style="padding:7px 18px;border-radius:0 0 10px 10px;font-size:16px;{{ flexTabSt }}">Flexible</button></div>
 <sc-if value="{{ isCal }}" hint-placeholder-val="{{ true }}">
 <div style="display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px 0;text-align:center;font-size:14px;font-weight:700;margin-top:14px">
-<span style="font-size:12px;color:#888">MO</span><span style="font-size:12px;color:#888">TU</span><span style="font-size:12px;color:#888">WE</span><span style="font-size:12px;color:#888">TH</span><span style="font-size:12px;color:#888">FR</span><span style="font-size:12px;color:#888">SA</span><span style="font-size:12px;color:#888">SU</span>
+<span style="font-size:12px;color:var(--hg-mut)">MO</span><span style="font-size:12px;color:var(--hg-mut)">TU</span><span style="font-size:12px;color:var(--hg-mut)">WE</span><span style="font-size:12px;color:var(--hg-mut)">TH</span><span style="font-size:12px;color:var(--hg-mut)">FR</span><span style="font-size:12px;color:var(--hg-mut)">SA</span><span style="font-size:12px;color:var(--hg-mut)">SU</span>
 <sc-for list="{{ days }}" as="d" hint-placeholder-count="35"><button onClick="{{ d.pick }}" disabled="{{ d.off }}" aria-label="{{ d.aria }}" style="height:40px;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:14px"><span style="width:36px;height:36px;border-radius:50%;display:flex;align-items:center;justify-content:center;{{ d.st }}">{{ d.n }}</span></button></sc-for>
 </div>
-<div style="display:flex;align-items:center;justify-content:center;gap:40px;margin-top:6px"><button onClick="{{ prevM }}" aria-label="Previous month" style="font-size:28px;color:#888;width:44px;height:44px">‹</button><span style="text-align:center"><span style="display:block;font-size:14px;color:#888">2027</span><b style="font-size:17px">{{ monthName }}</b></span><button onClick="{{ nextM }}" aria-label="Next month" style="font-size:28px;color:#888;width:44px;height:44px">›</button></div>
+<div style="display:flex;align-items:center;justify-content:center;gap:40px;margin-top:6px"><button onClick="{{ prevM }}" aria-label="Previous month" style="font-size:28px;color:var(--hg-mut);width:44px;height:44px">‹</button><span style="text-align:center"><span style="display:block;font-size:14px;color:var(--hg-mut)">2027</span><b style="font-size:17px">{{ monthName }}</b></span><button onClick="{{ nextM }}" aria-label="Next month" style="font-size:28px;color:var(--hg-mut);width:44px;height:44px">›</button></div>
 </sc-if>
 <sc-if value="{{ isFlex }}" hint-placeholder-val="{{ false }}">
 <div style="padding:16px 4px"><b>Stay for</b><div style="display:flex;gap:8px;margin:10px 0 16px"><sc-for list="{{ flexLens }}" as="f" hint-placeholder-count="3"><button class="chip" onClick="{{ f.pick }}" style="{{ f.st }}">{{ f.name }}</button></sc-for></div>
 <b>Go in</b><div style="display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:8px;margin-top:10px"><sc-for list="{{ flexMonths }}" as="f" hint-placeholder-count="6"><button class="chip" onClick="{{ f.pick }}" style="justify-content:center;{{ f.st }}">{{ f.name }}</button></sc-for></div></div>
 </sc-if>
 </div>
-<label style="display:flex;align-items:center;gap:12px;padding:14px 20px;font-size:15px;color:#777"><input type="checkbox" checked="{{ showUnavail }}" onChange="{{ toggleUnavail }}" style="width:22px;height:22px">Show unavailable dates in search results</label>
+<label style="display:flex;align-items:center;gap:12px;padding:14px 20px;font-size:15px;color:var(--hg-mut)"><input type="checkbox" checked="{{ showUnavail }}" onChange="{{ toggleUnavail }}" style="width:22px;height:22px">Show unavailable dates in search results</label>
 <div style="display:flex;justify-content:center;gap:12px"><button class="chip" onClick="{{ clearDates }}" style="height:50px">Clear</button><button class="cta" onClick="{{ pickDates }}" style="{{ pickSt }}">{{ pickLabel }}</button></div>
 </div>
 </sc-if>
 
 <sc-if value="{{ pGuests }}" hint-placeholder-val="{{ false }}">
 <div class="step-in">
-<div style="margin:10px 16px 0;border:1.5px solid #CFCFCF;border-radius:16px;padding:6px 18px 12px">
+<div style="margin:10px 16px 0;border:1.5px solid var(--hg-line);border-radius:16px;padding:6px 18px 12px">
 <sc-for list="{{ steppers }}" as="g" hint-placeholder-count="3">
-<div style="display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid #EEE"><div><div style="font-size:17px;font-weight:700">{{ g.label }}</div><div style="font-size:13px;color:#888">{{ g.sub }}</div></div>
-<div style="display:flex;align-items:center;gap:16px"><button onClick="{{ g.dec }}" aria-label="Fewer {{ g.label }}" style="width:40px;height:40px;border-radius:50%;font-size:22px;{{ g.decSt }}">−</button><b style="font-size:18px;width:16px;text-align:center">{{ g.n }}</b><button onClick="{{ g.inc }}" aria-label="More {{ g.label }}" style="width:40px;height:40px;border-radius:50%;background:#F7A23F;color:#2B1600;font-size:22px">+</button></div></div>
+<div style="display:flex;align-items:center;justify-content:space-between;padding:14px 0;border-bottom:1px solid var(--hg-line)"><div><div style="font-size:17px;font-weight:700">{{ g.label }}</div><div style="font-size:13px;color:var(--hg-mut)">{{ g.sub }}</div></div>
+<div style="display:flex;align-items:center;gap:16px"><button onClick="{{ g.dec }}" aria-label="Fewer {{ g.label }}" style="width:40px;height:40px;border-radius:50%;font-size:22px;{{ g.decSt }}">−</button><b style="font-size:18px;width:16px;text-align:center">{{ g.n }}</b><button onClick="{{ g.inc }}" aria-label="More {{ g.label }}" style="width:40px;height:40px;border-radius:50%;background:var(--hg-p);color:var(--hg-op);font-size:22px">+</button></div></div>
 </sc-for>
-<p style="margin:12px 0 0;font-size:13px;color:#888">Smart default: <b style="color:#444">2 Adults</b></p></div>
-<div style="text-align:center;margin-top:20px"><button class="cta" onClick="{{ showStays }}">Show {{ liveCount }} Stays</button></div>
+<p style="margin:12px 0 0;font-size:13px;color:var(--hg-mut)">Smart default: <b style="color:var(--hg-ink)">2 Adults</b></p></div>
+<div style="text-align:center;margin-top:20px"><button class="cta" onClick="{{ showStays }}">{{ liveCountLbl }}</button></div>
 </div>
 </sc-if>
 </div>
@@ -354,12 +354,12 @@ button{cursor:pointer;background:none;border:none;padding:0}
 
 <sc-if value="{{ filtersOpen }}" hint-placeholder-val="{{ false }}">
 <div class="sheet" style="top:0;bottom:0;display:flex;flex-direction:column;padding:50px 0 0">
-<div style="margin:0 14px;border:1.5px solid #CFCFCF;border-radius:20px;padding:14px 16px;flex:1;display:flex;flex-direction:column;gap:12px;overflow-y:auto">
-<div style="display:flex;justify-content:space-between;align-items:center"><button onClick="{{ closeFilters }}" aria-label="Close filters"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff" stroke="#8A8A8A" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M8 8l8 8M16 8l-8 8"></path></svg></button><h2 class="h2">Filter Stays</h2><button class="chip" style="height:32px" onClick="{{ resetFilters }}">Reset</button></div>
+<div style="margin:0 14px;border:1.5px solid var(--hg-line);border-radius:20px;padding:14px 16px;flex:1;display:flex;flex-direction:column;gap:12px;overflow-y:auto">
+<div style="display:flex;justify-content:space-between;align-items:center"><button onClick="{{ closeFilters }}" aria-label="Close filters"><svg width="34" height="34" viewBox="0 0 24 24" fill="#fff" stroke="var(--hg-acc)" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M8 8l8 8M16 8l-8 8"></path></svg></button><h2 class="h2">Filter Stays</h2><button class="chip" style="height:32px" onClick="{{ resetFilters }}">Reset</button></div>
 <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center"><sc-for list="{{ fTypes }}" as="f" hint-placeholder-count="5"><button class="chip" onClick="{{ f.pick }}" style="{{ f.st }}">{{ f.name }}</button></sc-for></div>
 <div style="text-align:center;font-size:16px">Set Price Range</div>
-<div style="display:flex;gap:12px;align-items:flex-end;height:80px"><sc-for list="{{ bars }}" as="b" hint-placeholder-count="8"><span style="flex:1;height:80px;background:#D2D2D2;border-radius:8px;display:flex;align-items:flex-end;overflow:hidden"><span style="width:100%;{{ b.st }}"></span></span></sc-for></div>
-<div style="display:flex;align-items:center;gap:12px"><input type="range" min="80" max="400" step="10" value="{{ fMax }}" onChange="{{ onMax }}" aria-label="Maximum price per night" style="flex:1;accent-color:#F7A23F"><span style="background:#F2F2F5;border-radius:10px;padding:8px 12px;font-weight:700;font-size:14px;white-space:nowrap">{{ maxLabel }}</span></div>
+<div style="display:flex;gap:12px;align-items:flex-end;height:80px"><sc-for list="{{ bars }}" as="b" hint-placeholder-count="8"><span style="flex:1;height:80px;background:var(--hg-line);border-radius:8px;display:flex;align-items:flex-end;overflow:hidden"><span style="width:100%;{{ b.st }}"></span></span></sc-for></div>
+<div style="display:flex;align-items:center;gap:12px"><input type="range" min="80" max="400" step="10" value="{{ fMax }}" onChange="{{ onMax }}" aria-label="Maximum price per night" style="flex:1;accent-color:var(--hg-p)"><span style="background:var(--hg-ph);border-radius:10px;padding:8px 12px;font-weight:700;font-size:14px;white-space:nowrap">{{ maxLabel }}</span></div>
 <div style="text-align:center;font-size:16px">Pick Amenities</div>
 <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center"><sc-for list="{{ fAm }}" as="f" hint-placeholder-count="4"><button class="chip" onClick="{{ f.pick }}" style="{{ f.st }}">{{ f.name }}</button></sc-for></div>
 <div style="text-align:center;font-size:16px">Filter Ratings</div>
@@ -367,35 +367,35 @@ button{cursor:pointer;background:none;border:none;padding:0}
 <div style="text-align:center;font-size:16px">Extras</div>
 <div style="display:flex;gap:8px;flex-wrap:wrap;justify-content:center"><sc-for list="{{ fEx }}" as="f" hint-placeholder-count="3"><button class="chip" onClick="{{ f.pick }}" style="{{ f.st }}">{{ f.name }}</button></sc-for></div>
 </div>
-<div style="text-align:center;padding:14px 0 30px"><button class="cta" onClick="{{ closeFilters }}">Show {{ count }} Stays</button></div>
+<div style="text-align:center;padding:14px 0 30px"><button class="cta" onClick="{{ closeFilters }}">{{ countLbl }}</button></div>
 </div>
 </sc-if>
 
 <sc-if value="{{ loginOpen }}" hint-placeholder-val="{{ false }}">
 <div style="position:absolute;inset:0;background:rgba(255,255,255,.55);backdrop-filter:blur(6px);z-index:40"></div>
-<div role="dialog" aria-modal="true" aria-label="Log in or sign up" style="position:absolute;left:22px;right:22px;top:110px;background:#fff;border-radius:32px;padding:20px 22px 14px;z-index:41;box-shadow:0 18px 50px rgba(0,0,0,.2)">
-<button onClick="{{ closeLogin }}" aria-label="Close" style="position:absolute;right:10px;top:10px;width:40px;height:40px;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="#F2F2F2" stroke="#8A8A8A" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="M8 8l8 8M16 8l-8 8"/></svg></button>
+<div role="dialog" aria-modal="true" aria-label="Log in or sign up" style="position:absolute;left:22px;right:22px;top:110px;background:var(--hg-surf);border-radius:32px;padding:20px 22px 14px;z-index:41;box-shadow:0 18px 50px rgba(0,0,0,.2)">
+<button onClick="{{ closeLogin }}" aria-label="Close" style="position:absolute;right:10px;top:10px;width:40px;height:40px;display:flex;align-items:center;justify-content:center"><svg width="28" height="28" viewBox="0 0 24 24" fill="var(--hg-ph)" stroke="var(--hg-acc)" stroke-width="1.8" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><path d="M8 8l8 8M16 8l-8 8"></path></svg></button>
 <sc-if value="{{ lForm }}" hint-placeholder-val="{{ true }}">
-<div style="display:flex;gap:4px;background:#F0F0F0;border-radius:999px;padding:4px;margin:0 48px 18px 0"><button onClick="{{ tabLogin }}" style="flex:1;font-size:15px;font-weight:700;height:36px;border-radius:999px;{{ tabLSt }}">Log in</button><button onClick="{{ tabSignup }}" style="flex:1;font-size:15px;font-weight:700;height:36px;border-radius:999px;{{ tabSSt }}">Sign up</button></div>
-<sc-if value="{{ signup }}" hint-placeholder-val="{{ false }}"><label style="display:block;font-size:14px;font-weight:700;color:#333;margin-bottom:12px">Full name<input class="field" value="{{ name }}" onChange="{{ onName }}" placeholder="Your name" style="margin-top:6px;font-weight:400;color:#444"></label></sc-if>
-<label style="display:block;font-size:14px;font-weight:700;color:#333">E-Mail</label>
-<div style="display:flex;gap:12px;align-items:center;margin-top:6px"><input class="field" type="email" aria-label="E-Mail" value="{{ email }}" onChange="{{ onEmail }}" placeholder="example@email.com" style="color:#444;{{ emailSt }}"><button onClick="{{ faceId }}" aria-label="Log in with Face ID" style="width:44px;height:44px;flex-shrink:0"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="#777" stroke-width="2" aria-hidden="true"><path d="M3 8V5a2 2 0 012-2h3M16 3h3a2 2 0 012 2v3M21 16v3a2 2 0 01-2 2h-3M8 21H5a2 2 0 01-2-2v-3M9 9v1M15 9v1M8 15c2 2 6 2 8 0"/></svg></button></div>
-<div style="display:flex;justify-content:space-between;margin-top:14px;font-size:14px"><b style="color:#333">Password</b><button onClick="{{ forgot }}" style="color:#999;text-decoration:underline;font-size:14px">Forgot?</button></div>
-<div style="display:flex;gap:12px;align-items:center;margin-top:6px"><div style="position:relative;flex:1"><input class="field" type="{{ pwType }}" aria-label="Password" value="{{ pw }}" onChange="{{ onPw }}" placeholder="Type here..." style="color:#444;padding-right:44px"><button onClick="{{ togglePw }}" aria-label="Show password" style="position:absolute;right:8px;top:8px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#333" stroke-width="2.2" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button></div>
+<div style="display:flex;gap:4px;background:var(--hg-ph);border-radius:999px;padding:4px;margin:0 48px 18px 0"><button onClick="{{ tabLogin }}" style="flex:1;font-size:15px;font-weight:700;height:36px;border-radius:999px;{{ tabLSt }}">Log in</button><button onClick="{{ tabSignup }}" style="flex:1;font-size:15px;font-weight:700;height:36px;border-radius:999px;{{ tabSSt }}">Sign up</button></div>
+<sc-if value="{{ signup }}" hint-placeholder-val="{{ false }}"><label style="display:block;font-size:14px;font-weight:700;color:var(--hg-ink);margin-bottom:12px">Full name<input class="field" value="{{ name }}" onChange="{{ onName }}" placeholder="Your name" style="margin-top:6px;font-weight:400;color:var(--hg-ink)"></label></sc-if>
+<label style="display:block;font-size:14px;font-weight:700;color:var(--hg-ink)">E-Mail</label>
+<div style="display:flex;gap:12px;align-items:center;margin-top:6px"><input class="field" type="email" aria-label="E-Mail" value="{{ email }}" onChange="{{ onEmail }}" placeholder="example@email.com" style="color:var(--hg-ink);{{ emailSt }}"><button onClick="{{ faceId }}" aria-label="Log in with Face ID" style="width:44px;height:44px;flex-shrink:0"><svg width="38" height="38" viewBox="0 0 24 24" fill="none" stroke="var(--hg-mut)" stroke-width="2" aria-hidden="true"><path d="M3 8V5a2 2 0 012-2h3M16 3h3a2 2 0 012 2v3M21 16v3a2 2 0 01-2 2h-3M8 21H5a2 2 0 01-2-2v-3M9 9v1M15 9v1M8 15c2 2 6 2 8 0"></path></svg></button></div>
+<div style="display:flex;justify-content:space-between;margin-top:14px;font-size:14px"><b style="color:var(--hg-ink)">Password</b><button onClick="{{ forgot }}" style="color:var(--hg-mut);text-decoration:underline;font-size:14px">Forgot?</button></div>
+<div style="display:flex;gap:12px;align-items:center;margin-top:6px"><div style="position:relative;flex:1"><input class="field" type="{{ pwType }}" aria-label="Password" value="{{ pw }}" onChange="{{ onPw }}" placeholder="Type here..." style="color:var(--hg-ink);padding-right:44px"><button onClick="{{ togglePw }}" aria-label="Show password" style="position:absolute;right:8px;top:8px"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--hg-ink)" stroke-width="2.2" aria-hidden="true"><path d="M2 12s4-7 10-7 10 7 10 7-4 7-10 7S2 12 2 12z"></path><circle cx="12" cy="12" r="3"></circle></svg></button></div>
 </div>
 <sc-if value="{{ loginErr }}" hint-placeholder-val="{{ false }}"><p role="alert" style="margin:8px 0 0;color:#C0392B;font-size:13px;font-weight:700">{{ loginErr }}</p></sc-if>
-<button onClick="{{ submitLogin }}" style="width:100%;height:46px;margin-top:14px;border-radius:999px;background:#F7A23F;color:#2B1600;font-weight:800;font-size:16px">{{ loginBtn }}</button>
-<div style="display:flex;align-items:center;gap:10px;margin-top:16px;font-size:13px;color:#999"><span style="flex:1;height:1px;background:#E2E2E2"></span>or continue with<span style="flex:1;height:1px;background:#E2E2E2"></span></div>
-<div style="display:flex;justify-content:center;gap:18px;margin-top:8px"><sc-for list="{{ socials }}" as="s" hint-placeholder-count="3"><button onClick="{{ s.go }}" aria-label="Continue with {{ s.name }}" style="width:52px;height:52px;border-radius:50%;background:#444;color:#fff;font-size:24px;font-weight:800">{{ s.g }}<sc-if value="{{ s.apple }}" hint-placeholder-val="{{ false }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true" style="display:block;margin:auto"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"/></svg></sc-if></button></sc-for></div>
+<button onClick="{{ submitLogin }}" style="width:100%;height:46px;margin-top:14px;border-radius:999px;background:var(--hg-p);color:var(--hg-op);font-weight:800;font-size:16px">{{ loginBtn }}</button>
+<div style="display:flex;align-items:center;gap:10px;margin-top:16px;font-size:13px;color:var(--hg-mut)"><span style="flex:1;height:1px;background:var(--hg-line)"></span>or continue with<span style="flex:1;height:1px;background:var(--hg-line)"></span></div>
+<div style="display:flex;justify-content:center;gap:18px;margin-top:8px"><sc-for list="{{ socials }}" as="s" hint-placeholder-count="3"><button onClick="{{ s.go }}" aria-label="Continue with {{ s.name }}" style="width:52px;height:52px;border-radius:50%;background:var(--hg-dk);color:#fff;font-size:24px;font-weight:800">{{ s.g }}<sc-if value="{{ s.apple }}" hint-placeholder-val="{{ false }}"><svg width="24" height="24" viewBox="0 0 24 24" fill="#fff" aria-hidden="true" style="display:block;margin:auto"><path d="M16.4 12.6c0-2.6 2.1-3.8 2.2-3.9-1.2-1.8-3.1-2-3.7-2-1.6-.2-3.1.9-3.9.9-.8 0-2-.9-3.4-.9-1.7 0-3.3 1-4.2 2.6-1.8 3.1-.5 7.7 1.3 10.2.9 1.2 1.9 2.6 3.2 2.6 1.3-.1 1.8-.8 3.3-.8s2 .8 3.4.8c1.4 0 2.3-1.3 3.1-2.5 1-1.4 1.4-2.8 1.4-2.9 0 0-2.7-1-2.7-4.1zM13.9 4.9c.7-.9 1.2-2 1.1-3.2-1 0-2.3.7-3 1.6-.7.8-1.3 2-1.1 3.1 1.1.1 2.3-.6 3-1.5z"></path></svg></sc-if></button></sc-for></div>
 <div style="text-align:center;margin-top:12px"><button onClick="{{ guest }}" style="font-size:14px;text-decoration:underline;height:32px">Continue as a Guest</button></div>
 </sc-if>
 <sc-if value="{{ lVerify }}" hint-placeholder-val="{{ false }}">
-<h2 class="h2" style="font-size:20px">Verify it's you</h2><p style="margin:6px 0 14px;text-align:center;font-size:14px;color:#777">{{ vNote }}</p>
+<h2 class="h2" style="font-size:20px">Verify it's you</h2><p style="margin:6px 0 14px;text-align:center;font-size:14px;color:var(--hg-mut)">{{ vNote }}</p>
 <div style="display:flex;gap:12px"><button class="chip" onClick="{{ vMail }}" style="flex:1;justify-content:center;height:44px;{{ vMailSt }}">E-Mail</button><button class="chip" onClick="{{ vSms }}" style="flex:1;justify-content:center;height:44px;{{ vSmsSt }}">SMS</button></div>
 <sc-if value="{{ vOpt }}" hint-placeholder-val="{{ false }}">
-<label style="display:block;font-size:14px;font-weight:700;color:#333;margin:18px 0 6px;text-align:center">Enter the 4-digit code</label>
-<input inputmode="numeric" maxlength="4" aria-label="Verification code" value="{{ code }}" onChange="{{ onCode }}" placeholder="• • • •" style="width:100%;box-sizing:border-box;height:56px;border-radius:14px;border:1.5px solid #F7A23F;text-align:center;font-size:28px;letter-spacing:18px;font-weight:800;outline:none">
-<div style="display:flex;justify-content:space-between;margin-top:12px"><button onClick="{{ autofillCode }}" style="color:#B35C00;font-weight:700;font-size:14px">Autofill from {{ vOpt }}</button><button onClick="{{ resend }}" style="color:#999;text-decoration:underline;font-size:14px">Resend</button></div>
+<label style="display:block;font-size:14px;font-weight:700;color:var(--hg-ink);margin:18px 0 6px;text-align:center">Enter the 4-digit code</label>
+<input inputmode="numeric" maxlength="4" aria-label="Verification code" value="{{ code }}" onChange="{{ onCode }}" placeholder="• • • •" style="width:100%;box-sizing:border-box;height:56px;border-radius:14px;border:1.5px solid var(--hg-p);text-align:center;font-size:28px;letter-spacing:18px;font-weight:800;outline:none">
+<div style="display:flex;justify-content:space-between;margin-top:12px"><button onClick="{{ autofillCode }}" style="color:var(--hg-link);font-weight:700;font-size:14px">Autofill from {{ vOpt }}</button><button onClick="{{ resend }}" style="color:var(--hg-mut);text-decoration:underline;font-size:14px">Resend</button></div>
 </sc-if>
 <div style="text-align:center;margin-top:16px"><button class="cta" onClick="{{ verify }}" style="height:44px;font-size:16px;{{ verifySt }}">Verify</button></div>
 </sc-if>
@@ -403,15 +403,22 @@ button{cursor:pointer;background:none;border:none;padding:0}
 </sc-if>
 
 <sc-if value="{{ processing }}" hint-placeholder-val="{{ false }}">
-<div style="position:absolute;inset:0;background:rgba(255,255,255,.9);z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px"><span style="width:56px;height:56px;border-radius:50%;border:6px solid #FCD9A8;border-top-color:#F7A23F;animation:spin 0.8s linear infinite"></span><b style="font-size:18px">{{ processingText }}</b></div>
+<div style="position:absolute;inset:0;background:rgba(255,255,255,.9);z-index:60;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:16px"><span style="width:56px;height:56px;border-radius:50%;border:6px solid var(--hg-tint2);border-top-color:var(--hg-p);animation:spin 0.8s linear infinite"></span><b style="font-size:18px">{{ processingText }}</b></div>
 </sc-if>
 
 <sc-if value="{{ toast }}" hint-placeholder-val="{{ false }}">
-<div role="status" style="position:absolute;left:50%;transform:translateX(-50%);bottom:5px;white-space:nowrap;max-width:360px;overflow:hidden;text-overflow:ellipsis;background:#8A8A8A;color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);border-radius:999px;padding:3px 14px;font-family:Nunito,system-ui,sans-serif;font-size:12px;font-weight:700;text-align:center;z-index:70">{{ toast }}</div>
+<div role="status" style="position:absolute;left:50%;transform:translateX(-50%);bottom:5px;white-space:nowrap;max-width:360px;overflow:hidden;text-overflow:ellipsis;background:var(--hg-acc);color:#fff;box-shadow:0 2px 8px rgba(0,0,0,.15);border-radius:999px;padding:3px 14px;font-family:Nunito,system-ui,sans-serif;font-size:12px;font-weight:700;text-align:center;z-index:70">{{ toast }}</div>
+</sc-if>
+<sc-if value="{{ kbdOn }}" hint-placeholder-val="{{ false }}">
+<div aria-hidden="true" onMouseDown="{{ kbdHold }}" style="position:absolute;left:0;right:0;bottom:0;z-index:90;padding:8px 3px 30px;display:flex;flex-direction:column;gap:11px;font-family:-apple-system,system-ui,sans-serif;{{ kbdSt }}">
+<sc-for list="{{ kbdRows }}" as="r" hint-placeholder-count="4"><div style="display:flex;justify-content:center;gap:6px;padding:0 {{ r.pad }}px">
+<sc-for list="{{ r.keys }}" as="k" hint-placeholder-count="10"><button tabindex="-1" onMouseDown="{{ k.press }}" style="height:42px;border-radius:5px;font-size:{{ k.fs }}px;display:flex;align-items:center;justify-content:center;box-shadow:0 1px 0 rgba(0,0,0,.3);{{ k.st }}">{{ k.label }}</button></sc-for>
+</div></sc-for>
+</div>
 </sc-if>
 </div>
 </x-dc>
-<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":402,"height":874}}'>
+<script type="text/x-dc" data-dc-script data-props="{&quot;theme&quot;:{&quot;editor&quot;:&quot;enum&quot;,&quot;options&quot;:[&quot;Night&quot;,&quot;Day&quot;,&quot;Viva Magenta&quot;,&quot;Original Orange&quot;,&quot;Original Orange (Dark)&quot;,&quot;Sunset Coral&quot;,&quot;Gold &amp; Sage&quot;,&quot;Champagne Taupe&quot;,&quot;Posh Emerald Cream&quot;,&quot;Midnight Gold (dark)&quot;,&quot;Emerald Brass (dark)&quot;],&quot;default&quot;:&quot;Day&quot;,&quot;section&quot;:&quot;Theme&quot;},&quot;useCustom&quot;:{&quot;editor&quot;:&quot;boolean&quot;,&quot;default&quot;:false,&quot;section&quot;:&quot;Custom colors&quot;,&quot;label&quot;:&quot;Use custom colors&quot;},&quot;cPrimary&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#F7A23F&quot;,&quot;section&quot;:&quot;Custom colors&quot;,&quot;label&quot;:&quot;Primary&quot;},&quot;cOnPrimary&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#2B1600&quot;,&quot;section&quot;:&quot;Custom colors&quot;,&quot;label&quot;:&quot;Text on primary&quot;},&quot;cInk&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#444444&quot;,&quot;section&quot;:&quot;Custom colors&quot;,&quot;label&quot;:&quot;Text&quot;},&quot;cAccent&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#8A8A8A&quot;,&quot;section&quot;:&quot;Custom colors&quot;,&quot;label&quot;:&quot;Accent&quot;},&quot;cMuted&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#888888&quot;,&quot;section&quot;:&quot;Custom colors&quot;,&quot;label&quot;:&quot;Muted text&quot;},&quot;cSurface&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#FFFFFF&quot;,&quot;section&quot;:&quot;Custom colors&quot;,&quot;label&quot;:&quot;Background&quot;},&quot;cTint&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#FFF7EC&quot;,&quot;section&quot;:&quot;Custom colors&quot;,&quot;label&quot;:&quot;Soft tint&quot;},&quot;cDark&quot;:{&quot;editor&quot;:&quot;color&quot;,&quot;default&quot;:&quot;#444444&quot;,&quot;section&quot;:&quot;Custom colors&quot;,&quot;label&quot;:&quot;Dark panels&quot;},&quot;$preview&quot;:{&quot;width&quot;:402,&quot;height&quot;:874}}">
 class Component extends DCLogic {
 componentDidMount() {
   this.timers = [];
@@ -431,14 +438,17 @@ S() {
     filtersOpen: false, fT: [], fMax: 400, fA: [], fR: 0, fE: [], favs: {}, sel: 0, mapSel: null,
     pay: 'card', card: 0, payLater: false, addCard: false, cardNum: '', billing: true, processing: false,
     bookings: [], thread: null, reply: '', toast: '', cur: '$', notif: true, revTab: 'Recent', pending: false, guest: false, gName: '', gEmail: '', gPhone: '',
-    msgs: [{ from: 'HomiGo Team', init: 'H', color: '#F7A23F', time: 'Today', unread: true, items: [{ me: false, text: 'Welcome to HomiGo! Prices you see are the prices you pay, and you can filter for Pay later and Free cancellation anytime.' }] }]
+    msgs: [{ from: 'HomiGo Team', init: 'H', color: 'var(--hg-p)', time: 'Today', unread: true, items: [{ me: false, text: 'Welcome to HomiGo! Prices you see are the prices you pay, and you can filter for Pay later and Free cancellation anytime.' }] }]
   }, this.state || {});
 }
 renderVals() {
   const s = this.S();
   const set = (o) => this.setState(o);
   const toast = (t) => { set({ toast: t }); clearTimeout(this.tt); this.tt = setTimeout(() => this.setState({ toast: '' }), 2200); };
-  const O = '#F7A23F';
+  const THEMES0 = {"Original Orange (Dark)": {"p": "#ff8000", "op": "#000000", "ink": "#ffffff", "acc": "#b7b7b7", "mut": "#888888", "link": "#ff8000", "tint": "#6d6d6d", "tint2": "#5a3a12", "ph": "#2b2b2b", "line": "#333333", "icon": "#5a5a5a", "surf": "#1b1b1b", "dk": "#000000"}, "Viva Magenta": {"p": "#BB2649", "op": "#FFFFFF", "ink": "#1A0A10", "acc": "#1A0A10", "mut": "#6E5A60", "link": "#BB2649", "tint": "#FFF1E8", "tint2": "#FFBE98", "ph": "#FFE3D2", "line": "#EBDDD6", "icon": "#E8A88A", "surf": "#FFFFFF", "dk": "#1A0A10"}, "Original Orange": {"p": "#F7A23F", "op": "#2B1600", "ink": "#444444", "acc": "#8A8A8A", "mut": "#888888", "link": "#B35C00", "tint": "#FFF7EC", "tint2": "#FCD9A8", "ph": "#E4E4E4", "line": "#E2E2E2", "icon": "#B5B5B5", "surf": "#FFFFFF", "dk": "#444444"}, "Sunset Coral": {"p": "#FF7A45", "op": "#2A1205", "ink": "#1F2A44", "acc": "#5B6B8C", "mut": "#7A8399", "link": "#C2410C", "tint": "#FFF3EC", "tint2": "#FFD3BF", "ph": "#E6E9F0", "line": "#E4E7EE", "icon": "#A9B0C2", "surf": "#FFFFFF", "dk": "#1F2A44"}, "Gold & Sage": {"p": "#E8B04A", "op": "#141A2E", "ink": "#141A2E", "acc": "#7C9A6D", "mut": "#7D8595", "link": "#8A6514", "tint": "#FBF6E9", "tint2": "#F3DFAE", "ph": "#E8ECE0", "line": "#E3E7DA", "icon": "#B8C2AC", "surf": "#FFFFFF", "dk": "#141A2E"}, "Champagne Taupe": {"p": "#C8A97E", "op": "#3A2F25", "ink": "#4A3F35", "acc": "#A39482", "mut": "#8F8273", "link": "#8C6B3F", "tint": "#F7F1E8", "tint2": "#EADBC4", "ph": "#E6DCCF", "line": "#E4DACD", "icon": "#BDAF9C", "surf": "#FBF8F3", "dk": "#4A3F35"}, "Posh Emerald Cream": {"p": "#C29A4E", "op": "#1F2A22", "ink": "#1F3A30", "acc": "#2F5E4E", "mut": "#857B62", "link": "#8A6A2A", "tint": "#FBF2DA", "tint2": "#EAD7A6", "ph": "#EDE4C9", "line": "#E9E0C6", "icon": "#C2B48F", "surf": "#FCF7E8", "dk": "#1F4D3F"}, "Midnight Gold (dark)": {"p": "#F5B83D", "op": "#141A2E", "ink": "#F1F3F9", "acc": "#6C7AA8", "mut": "#8D97B5", "link": "#F5B83D", "tint": "#2E2A22", "tint2": "#5A4A22", "ph": "#2A3350", "line": "#2A3350", "icon": "#56607F", "surf": "#1C2440", "dk": "#0E1322"}, "Emerald Brass (dark)": {"p": "#C9A45C", "op": "#0F2A24", "ink": "#F3EEE2", "acc": "#5E8378", "mut": "#8FA89F", "link": "#C9A45C", "tint": "#2A3A2C", "tint2": "#5A5030", "ph": "#1C3D35", "line": "#22493F", "icon": "#4E7266", "surf": "#143630", "dk": "#0A1F1B"}};
+  const THEMES = Object.assign({ Night: Object.assign({}, THEMES0['Original Orange (Dark)'], { field: '#2A2A2A', mut: '#A0A0A0' }), Day: Object.assign({}, THEMES0['Original Orange'], { p: '#F7A23F', op: '#2B1600', ink: '#444444', acc: '#8A8A8A', mut: '#888888', surf: '#FFFFFF', tint: '#FFF7EC', dk: '#444444' }) }, THEMES0);
+  const dark = (() => { const t = THEMES[this.props.theme] || THEMES['Original Orange']; const c = ((this.props.useCustom && this.props.cSurface) || t.surf || '#FFFFFF').replace('#', ''); const n = parseInt(c.length === 3 ? c.split('').map((x) => x + x).join('') : c, 16); return ((n >> 16) * 0.3 + ((n >> 8) & 255) * 0.59 + (n & 255) * 0.11) < 110; })();
+  const O = 'var(--hg-p)';
   const PH = '/_blob/47fb0d7a4ea8086fd525b21e9c4c2e1f';
   const IMG = { a: PH, b: PH, c: PH, d: PH, e: PH, f: PH, g: PH };
   const DATA = [
@@ -490,6 +500,30 @@ renderVals() {
       about: 'Comfortable ' + type.toLowerCase() + ' in ' + city.split(',')[0] + ', close to cafés, transit and the best of ' + loc + '. Photos coming soon.' });
     gid++;
   }));
+  const TOPC = {
+    'Lake Tahoe': 'Los Angeles', 'Mexico City': 'Los Angeles',
+    'Galway': 'Toronto', 'Banff': 'Toronto', 'Asheville': 'Toronto',
+    'Rome': 'São Paulo', 'Barcelona': 'São Paulo',
+    'Lisbon': 'Hong Kong', 'Kyoto': 'Hong Kong',
+    'Cotswolds': 'London', 'London': 'London', 'Paris': 'Paris', 'Istanbul': 'Istanbul'
+  };
+  const HOODS = {
+    'Los Angeles': ['Silver Lake, LA', 'Venice, LA', 'Santa Monica, LA', 'Echo Park, LA', 'West Hollywood, LA', 'Malibu, LA', 'Los Feliz, LA', 'Downtown, LA', 'Highland Park, LA', 'Culver City, LA'],
+    'Toronto': ['Leslieville, Toronto', 'The Annex, Toronto', 'Kensington, Toronto', 'Yorkville, Toronto', 'Queen West, Toronto', 'Distillery, Toronto', 'Toronto Islands'],
+    'São Paulo': ['Vila Madalena, São Paulo', 'Jardins, São Paulo', 'Pinheiros, São Paulo', 'Moema, São Paulo', 'Liberdade, São Paulo', 'Itaim Bibi, São Paulo'],
+    'Hong Kong': ['Sheung Wan, Hong Kong', 'Central, Hong Kong', 'Kowloon, Hong Kong', 'Lantau, Hong Kong', 'Sai Kung, Hong Kong', 'Wan Chai, Hong Kong'],
+    'London': ['Richmond, London'], 'Paris': [], 'Istanbul': []
+  };
+  const DIST = { 'Los Angeles': '2,450 miles away', 'Toronto': '350 miles away', 'São Paulo': '4,760 miles away', 'Hong Kong': '8,050 miles away', 'London': '3,460 miles away', 'Paris': '3,630 miles away', 'Istanbul': '5,010 miles away' };
+  const hi = {};
+  DATA.forEach((l) => {
+    if (l.city === 'Chelsea, NYC') return;
+    const to = TOPC[l.loc]; if (!to || to === l.loc) return;
+    const list = HOODS[to]; hi[to] = hi[to] || 0;
+    const city = list.length ? list[hi[to]++ % list.length] : to;
+    const short = city.split(',')[0];
+    Object.assign(l, { loc: to, city, dist: DIST[to], near: 'Central ' + short, about: 'Comfortable ' + l.type.toLowerCase() + ' in ' + short + ', close to cafés, transit and the best of ' + to + '. Photos coming soon.' });
+  });
   const PIN = DATA.find((l) => l.city === 'Chelsea, NYC');
   Object.assign(PIN, { type: 'Hotel', tag: 'Top Picks', rate: 4.9, about: 'Comfortable hotel in Chelsea, close to cafés, transit and the best of New York City. Photos coming soon.' });
   const rate = s.cur === '€' ? 0.92 : 1;
@@ -532,6 +566,7 @@ renderVals() {
   const open = (id) => () => set({ screen: 'listing', sel: id, sortOpen: false });
   const priceOf = (l) => (s.total && nights ? fmt(l.price * nights + 20 * nights + l.price * nights * 0.054) : fmt(l.price) + ' / night');
   const SP = { cottage0: 'Galway', cottage1: 'Galway', cottage2: 'Cotswolds', cottage4: 'Lisbon', hotel1: 'Rome', hotel2: 'New York City', hotel3: 'Kyoto', hotel4: 'New York City', cabin1: 'Lake Tahoe', cabin3: 'Asheville', cabin4: 'Banff', room0: 'New York City', room1: 'Lisbon', room2: 'Rome', room3: 'Istanbul' };
+  Object.keys(SP).forEach((k) => { if (TOPC[SP[k]]) SP[k] = TOPC[SP[k]]; });
   const PK = (l) => {
     const t = { Cottage: 'cottage', Hotel: 'hotel', Cabin: 'cabin', Room: 'room', Bedroom: 'bedroom' }[l.type] || 'room';
     const all = [0, 1, 2, 3, 4].map((i) => t + i);
@@ -576,7 +611,7 @@ renderVals() {
       const st = this.S();
       const code = 'HG-' + Math.random().toString(36).slice(2, 7).toUpperCase();
       const b = { pc: PK(Lr), img: Lr.img, city: Lr.city, dates: dateShort, guests: guestLabel, code, total: fmt(tot), later: st.payLater };
-      const msg = { from: 'Host · ' + Lr.city.split(',')[0], init: Lr.city[0], color: '#444', time: 'Now', unread: true, items: [{ me: false, text: 'Hi ' + ((st.logged ? st.name : st.gName) || 'Matt').split(' ')[0] + '! Your stay ' + dateShort + ' is confirmed (' + code + '). Check-in is after 3 PM — message me anytime.' }] };
+      const msg = { from: 'Host · ' + Lr.city.split(',')[0], init: Lr.city[0], color: 'var(--hg-ink)', time: 'Now', unread: true, items: [{ me: false, text: 'Hi ' + ((st.logged ? st.name : st.gName) || 'Matt').split(' ')[0] + '! Your stay ' + dateShort + ' is confirmed (' + code + '). Check-in is after 3 PM — message me anytime.' }] };
       this.setState({ processing: false, screen: 'confirm', bookings: [b, ...st.bookings], msgs: [msg, ...st.msgs] });
     }, 1400);
   };
@@ -593,16 +628,16 @@ renderVals() {
     const forL = s.panelFrom === 'listing' ? DATA[s.sel] : null;
     const un = forL ? booked(forL, t) : (d * 7 + s.calM) % 13 === 3;
     let st = '';
-    if (s.s === t) st = 'background:#F7A23F;color:#2B1600;box-shadow:0 0 0 3px #2EA44F';
-    else if (s.e === t) st = 'background:#F7A23F;color:#2B1600;box-shadow:0 0 0 3px #D9534F';
-    else if (s.s && s.e && t > s.s && t < s.e) st = 'background:#FCD9A8;color:#2B1600';
-    else if (un) st = 'color:#C8C8C8;text-decoration:line-through';
+    if (s.s === t) st = 'background:var(--hg-p);color:var(--hg-op);box-shadow:0 0 0 3px #2EA44F';
+    else if (s.e === t) st = 'background:var(--hg-p);color:var(--hg-op);box-shadow:0 0 0 3px #D9534F';
+    else if (s.s && s.e && t > s.s && t < s.e) st = 'background:var(--hg-tint2);color:var(--hg-op)';
+    else if (un) st = 'color:var(--hg-line);text-decoration:line-through';
     days.push({ n: String(d), st, off: un, aria: MONTHS[s.calM] + ' ' + d,
       pick: () => { if (!s.s || s.e || t <= s.s) set({ s: t, e: null, flex: false }); else if (forL && !rangeFree(forL, s.s, t)) { set({ s: t, e: null }); toast('Some nights in between are booked — pick again'); } else set({ e: t }); } });
   }
 
-  const tabC = (t) => ((s.screen === 'thread' ? 'inbox' : s.tab) === t ? O : '#888');
-  const chipSt = (on) => (on ? 'background:#F7A23F;border-color:#F7A23F;color:#2B1600;font-weight:700' : '');
+  const tabC = (t) => ((s.screen === 'thread' ? 'inbox' : s.tab) === t ? O : 'var(--hg-mut)');
+  const chipSt = (on) => (on ? 'background:var(--hg-p);border-color:var(--hg-p);color:var(--hg-op);font-weight:700' : '');
   const toggleIn = (key, v) => () => { const a = s[key]; set({ [key]: a.includes(v) ? a.filter((x) => x !== v) : [...a, v] }); };
   const liveCount = DATA.filter((l) => match(l) && isAvail(l)).length;
   const cities = [...new Set(DATA.map((l) => l.loc))];
@@ -618,7 +653,7 @@ renderVals() {
     'Istanbul': ['Europe', 'Türkiye', 'Marmara'], 'Kyoto': ['Asia', 'Japan', 'Kansai'], 'Hong Kong': ['Asia', 'Hong Kong', 'Pearl River Delta']
   };
   const nStays = (cs) => DATA.filter((l) => cs.includes(l.loc)).length;
-  const cityRow = (c) => ({ name: c, count: nStays([c]) + ' stays', st: s.loc === c ? 'background:#FFF1DE;border-radius:10px;font-weight:800' : '', pick: () => set({ loc: c, locQ: c, panel: 'dates', browse: null, group: null }) });
+  const cityRow = (c) => ({ name: c, count: nStays([c]) + ' stays', st: s.loc === c ? 'background:var(--hg-tint);border-radius:10px;font-weight:800' : '', pick: () => set({ loc: c, locQ: c, panel: 'dates', browse: null, group: null }) });
   const lvl = { Continents: 0, Countries: 1, Regions: 2 }[s.browse];
   let sugg;
   if (q) sugg = Object.keys(GEO).filter((c) => c.toLowerCase().includes(q) || GEO[c].some((g) => g.toLowerCase().includes(q))).map(cityRow);
@@ -627,10 +662,10 @@ renderVals() {
     const groups = [...new Set(Object.values(GEO).map((g) => g[lvl]))];
     sugg = groups.map((g) => { const cs = Object.keys(GEO).filter((c) => GEO[c][lvl] === g); return { name: g, count: nStays(cs) + ' stays · ' + cs.length + (cs.length === 1 ? ' city' : ' cities'), st: '', pick: () => set({ group: g }) }; }).sort((a, b) => parseInt(b.count) - parseInt(a.count));
   } else sugg = cities.map(cityRow);
-  const panelStep = (k, label, val) => ({ label, val, st: s.panel === k ? 'border-color:#F7A23F;background:#FFF7EC' : '', pick: () => set({ panel: k }) });
-  const step = (key, label, subl, min) => ({ label, sub: subl, n: s[key], dec: () => set({ [key]: Math.max(min, s[key] - 1) }), inc: () => set({ [key]: Math.min(10, s[key] + 1) }), decSt: s[key] > min ? 'border:1.5px solid #F7A23F;color:#F7A23F' : 'border:1.5px solid #CCC;color:#CCC' });
-  const m = (k) => (s.pay === k ? 'box-shadow:0 0 0 3px #F7A23F' : '');
-  const r = (k) => (s.pay === k ? 'background:#F7A23F' : '');
+  const panelStep = (k, label, val) => ({ label, val, st: s.panel === k ? 'border-color:var(--hg-p);background:var(--hg-tint)' : '', pick: () => set({ panel: k }) });
+  const step = (key, label, subl, min) => ({ label, sub: subl, n: s[key], dec: () => set({ [key]: Math.max(min, s[key] - 1) }), inc: () => set({ [key]: Math.min(10, s[key] + 1) }), decSt: s[key] > min ? 'border:1.5px solid var(--hg-p);color:var(--hg-p)' : 'border:1.5px solid var(--hg-line);color:var(--hg-line)' });
+  const m = (k) => (s.pay === k ? 'box-shadow:0 0 0 3px var(--hg-p)' : '');
+  const r = (k) => (s.pay === k ? 'background:var(--hg-p)' : '');
   const thread = s.thread != null ? s.msgs[s.thread] : { from: '', items: [] };
   const isApp = s.screen === 'app';
   const unread = s.msgs.filter((x) => x.unread).length;
@@ -642,31 +677,67 @@ renderVals() {
     isList: isApp && s.tab === 'discover' && s.view === 'list', isMap: isApp && s.tab === 'discover' && s.view === 'map',
     isFavs: isApp && s.tab === 'favs', isInbox: isApp && s.tab === 'inbox', isThread: s.screen === 'thread', isProfile: isApp && s.tab === 'profile',
     isListing: s.screen === 'listing', isBooking: s.screen === 'booking', isConfirm: s.screen === 'confirm',
-    showNav: s.screen !== 'splash',
-    mainPad: s.screen === 'splash' || s.screen === 'thread' ? '' : s.screen === 'listing' ? 'margin-bottom:96px' : 'padding-bottom:96px',
-    c0: tabC('discover'), c1: tabC('favs'), c2: tabC('inbox'), c3: tabC('profile'), unread,
-    avRing: (s.tab === 'profile' && s.screen === 'app') ? 'box-shadow:0 0 0 2px #fff,0 0 0 4px #F7A23F' : '',
+    liveCountLbl: 'Show ' + liveCount + ' Stays', countLbl: 'Show ' + liveCount + ' Stays',
+    rootRef: (el) => {
+      if (!el || this._kbdEl === el) return; this._kbdEl = el;
+      const isText = (t) => t && ((t.tagName === 'INPUT' && !['checkbox', 'radio', 'range', 'button'].includes(t.type)) || t.tagName === 'TEXTAREA');
+      el.addEventListener('focusin', (e) => { if (isText(e.target)) { clearTimeout(this._kbT); if (!this.S().kbd) this.setState({ kbd: true }); } });
+      el.addEventListener('focusout', () => { clearTimeout(this._kbT); this._kbT = setTimeout(() => { if (!isText(document.activeElement)) this.setState({ kbd: false }); }, 60); });
+    },
+    kbdOn: !!s.kbd, kbdHold: (e) => e.preventDefault(),
+    kbdSt: dark ? 'background:#2C2C2E' : 'background:#D1D3D9',
+    kbdRows: (() => {
+      const typeK = (k) => (e) => {
+        e.preventDefault();
+        const el = document.activeElement; if (!el || !('value' in el)) return;
+        if (k === 'return') { el.blur(); this.setState({ kbd: false }); return; }
+        if (k === 'shift') { this.setState({ kShift: !s.kShift }); return; }
+        if (k === 'mode') { this.setState({ kNum: !s.kNum }); return; }
+        let v = el.value;
+        if (k === 'del') v = v.slice(0, -1); else v += k === 'space' ? ' ' : (s.kShift ? k.toUpperCase() : k);
+        const proto = el.tagName === 'TEXTAREA' ? HTMLTextAreaElement.prototype : HTMLInputElement.prototype;
+        Object.getOwnPropertyDescriptor(proto, 'value').set.call(el, v);
+        el.dispatchEvent(new Event('input', { bubbles: true }));
+        if (s.kShift && k.length === 1) this.setState({ kShift: false });
+      };
+      const keyBg = dark ? '#6B6B6E' : '#FFFFFF', modBg = dark ? '#47474A' : '#ACB1B9', fg = dark ? '#FFFFFF' : '#000000';
+      const K = (k, opt) => { opt = opt || {}; const lab = opt.label || (s.kShift && k.length === 1 ? k.toUpperCase() : k);
+        return { label: lab, press: typeK(k), fs: opt.fs || 22, st: 'background:' + (opt.mod ? modBg : keyBg) + ';color:' + fg + ';' + (opt.w ? 'width:' + opt.w + 'px;flex:none' : 'flex:1;max-width:34px') + (opt.on ? ';background:' + keyBg : '') }; };
+      const L = s.kNum ? ['1234567890', '-/:;()$&@"', '.,?!\''] : ['qwertyuiop', 'asdfghjkl', 'zxcvbnm'];
+      const r3 = L[2].split('').map((c) => K(c));
+      return [
+        { pad: 0, keys: L[0].split('').map((c) => K(c)) },
+        { pad: s.kNum ? 0 : 18, keys: L[1].split('').map((c) => K(c)) },
+        { pad: 0, keys: [K('shift', { label: s.kShift ? '⬆' : '⇧', mod: !s.kShift, on: s.kShift, w: 44, fs: 20 })].concat(r3, [K('del', { label: '⌫', mod: true, w: 44, fs: 20 })]) },
+        { pad: 0, keys: [K('mode', { label: s.kNum ? 'ABC' : '123', mod: true, w: 88, fs: 16 }), K('space', { label: 'space', w: 190, fs: 16 }), K('return', { label: 'return', mod: true, w: 88, fs: 16 })] }
+      ];
+    })(),
+    themeVars: Object.entries(Object.assign({}, THEMES[this.props.theme] || THEMES['Original Orange'], Object.fromEntries(Object.entries({ p: this.props.cPrimary, op: this.props.cOnPrimary, ink: this.props.cInk, acc: this.props.cAccent, mut: this.props.cMuted, surf: this.props.cSurface, tint: this.props.cTint, dk: this.props.cDark }).filter(([, v]) => v && this.props.useCustom)))).map(([k, v]) => '--hg-' + k + ':' + v).join(';'),
+    showNav: s.screen !== 'splash' && s.screen !== 'booking',
+    mainPad: s.screen === 'splash' || s.screen === 'thread' ? '' : s.screen === 'booking' ? 'padding-bottom:24px' : s.screen === 'listing' ? 'margin-bottom:96px' : 'padding-bottom:96px',
+    c0: tabC('discover'), c1: tabC('favs'), c2: tabC('inbox'), c3: tabC('profile'), unread, favCount: Object.keys(s.favs).filter((k) => s.favs[k]).length,
+    avRing: (s.tab === 'profile' && s.screen === 'app') ? 'box-shadow:0 0 0 2px #fff,0 0 0 4px var(--hg-p)' : '',
     greatMsg: 'Great, ' + ((s.logged ? s.name : s.gName) || 'Matt Z.').split(' ')[0] + ' 👍',
     hello: !s.logged ? 'Hi there 👋' : s.screen === 'confirm' ? 'Great, ' + (s.name || 'Matt Z.').split(' ')[0] + ' 👍' : (s.screen === 'listing' || s.screen === 'booking') ? (s.name || 'Matt Z.').split(' ')[0] + ' 😎' : 'Hello, ' + (s.name || 'Matt Z.').split(' ')[0] + ' 🤝', cur: s.cur, curName: s.cur === '$' ? 'USD ($)' : 'EUR (€)',
     toggleCur: () => { set({ cur: s.cur === '$' ? '€' : '$' }); toast('Currency: ' + (s.cur === '$' ? 'EUR (€)' : 'USD ($)')); },
     hasLoc: !!s.loc, noLoc: !s.loc, loc: s.loc, dateLabel, guestLabel, dateShort,
-    openLoc: () => set({ panel: 'loc', browse: null, group: null, panelFrom: null, sortOpen: false }), openFilters: () => set({ filtersOpen: true, sortOpen: false }),
+    openLoc: () => set({ panel: 'loc', browse: null, group: null, panelFrom: null, sortOpen: false }), openDatesBar: (e) => { e.stopPropagation(); set({ panel: 'dates', browse: null, group: null, panelFrom: null, sortOpen: false }); }, openGuestsBar: (e) => { e.stopPropagation(); set({ panel: 'guests', browse: null, group: null, panelFrom: null, sortOpen: false }); }, openFilters: () => set({ filtersOpen: true, sortOpen: false }),
     fCount: fCount || false,
     sortLabel: s.sort ? sortNames[s.sort].replace('Price: Low to High', 'Price ↑').replace('Price: High to Low', 'Price ↓') : 'Sort',
     sortSt: chipSt(!!s.sort), sortOpen: s.sortOpen, toggleSort: () => set({ sortOpen: !s.sortOpen }),
-    sorts: sortNames.map((n, i) => ({ name: n, st: i === s.sort ? 'font-weight:800;color:#B35C00' : '', pick: () => set({ sort: i, sortOpen: false }) })),
+    sorts: sortNames.map((n, i) => ({ name: n, st: i === s.sort ? 'font-weight:800;color:var(--hg-link)' : '', pick: () => set({ sort: i, sortOpen: false }) })),
     mapLabel: s.view === 'map' ? 'List' : 'Map', toggleMap: () => set({ view: s.view === 'map' ? 'list' : 'map', mapSel: res[0] ? res[0].id : null, sortOpen: false }),
     totalSt: chipSt(s.total), toggleTotal: () => { set({ total: !s.total }); if (!s.total && !nights) toast('Totals show once you pick dates'); },
-    cats: [['All', 'cottage2'], ['Rooms', 'bedroom0'], ['Cottages', 'cottage0'], ['Hotels', 'hotel1'], ['Cabins', 'cabin1']].map(([n, k]) => ({ name: n, pc: 'pimg p-' + k, st: s.cat === n ? 'box-shadow:0 0 0 3px #F7A23F inset;outline:3px solid #F7A23F;outline-offset:-3px' : '', pick: () => set({ cat: n }) })),
+    cats: [['All', 'cottage2'], ['Rooms', 'bedroom0'], ['Cottages', 'cottage0'], ['Hotels', 'hotel1'], ['Cabins', 'cabin1']].map(([n, k]) => ({ name: n, pc: 'pimg p-' + k, st: s.cat === n ? 'box-shadow:0 0 0 3px var(--hg-p) inset;outline:3px solid var(--hg-p);outline-offset:-3px' : '', pick: () => set({ cat: n }) })),
     results, noResults: !results.length, anyFilter,
     resultNote: results.length + (results.length === 1 ? ' stay' : ' stays') + (s.loc ? ' in ' + s.loc : '') + (s.sort ? ' · ' + sortNames[s.sort] : '') + (unavailN ? ' · ' + unavailN + ' unavailable shown' : ''),
     clearAll: () => set({ loc: '', locQ: '', cat: 'All', fT: [], fMax: 400, fA: [], fR: 0, fE: [] }),
-    pins: res.map((l) => ({ label: fmt(l.price), st: 'left:' + Math.min(l.x, 290) + 'px;top:' + Math.min(l.y, 420) + 'px;' + (s.mapSel === l.id ? 'background:#F7A23F;color:#2B1600;z-index:2' : 'background:#fff;color:#444'), pick: () => set({ mapSel: l.id }) })),
+    pins: res.map((l) => ({ label: fmt(l.price), st: 'left:' + Math.min(l.x, 290) + 'px;top:' + Math.min(l.y, 420) + 'px;' + (s.mapSel === l.id ? 'background:var(--hg-p);color:var(--hg-op);z-index:2' : 'background:var(--hg-surf);color:var(--hg-ink)'), pick: () => set({ mapSel: l.id }) })),
     mapCard: s.mapSel != null && res.find((l) => l.id === s.mapSel) ? decorate(DATA[s.mapSel]) : false,
     favList: DATA.filter((l) => s.favs[l.id]).map(decorate), noFavs: !DATA.some((l) => s.favs[l.id]),
     favNote: DATA.filter((l) => s.favs[l.id]).length + ' saved stays',
     msgs: s.msgs.map((x, i) => ({ ...x, last: x.items[x.items.length - 1].text, open: () => { const ms = s.msgs.slice(); ms[i] = { ...ms[i], unread: false }; set({ msgs: ms, thread: i, screen: 'thread' }); } })),
-    thread: { from: thread.from, items: thread.items.map((t) => ({ text: t.text, st: t.me ? 'align-self:flex-end;background:#F7A23F;color:#2B1600' : 'align-self:flex-start;background:#F1F1F1' })) },
+    thread: { from: thread.from, items: thread.items.map((t) => ({ text: t.text, st: t.me ? 'align-self:flex-end;background:var(--hg-p);color:var(--hg-op)' : 'align-self:flex-start;background:var(--hg-ph)' })) },
     reply: s.reply, onReply: (e) => set({ reply: e.target.value }),
     sendReply: () => { if (!s.reply.trim()) return; const ms = s.msgs.slice(); const th = ms[s.thread]; ms[s.thread] = { ...th, items: [...th.items, { me: true, text: s.reply }] }; set({ msgs: ms, reply: '' });
       setTimeout(() => { const st = this.S(); const m2 = st.msgs.slice(); const t2 = m2[st.thread]; if (!t2) return; m2[st.thread] = { ...t2, items: [...t2.items, { me: false, text: 'Thanks! I\'ll get back to you shortly.' }] }; this.setState({ msgs: m2 }); }, 1200); },
@@ -685,10 +756,10 @@ renderVals() {
     footSub: nights ? 'for ' + nights + ' nights' : '/ night', footNote: nights ? 'incl. fees & taxes' : 'No charge yet', reserve,
     nights, bSub: fmt(sub), bFees: fmt(fees), bTax: fmt(tax), bTotal: fmt(tot), cancelBy,
     payNow: () => set({ payLater: false }), payLaterOn: () => set({ payLater: true }),
-    payNowSt: !s.payLater ? 'border-color:#F7A23F;background:#FFF7EC' : '', payLaterSt: s.payLater ? 'border-color:#F7A23F;background:#FFF7EC' : '',
+    payNowSt: !s.payLater ? 'border-color:var(--hg-p);background:var(--hg-tint)' : '', payLaterSt: s.payLater ? 'border-color:var(--hg-p);background:var(--hg-tint)' : '',
     pickCard: () => set({ pay: 'card' }), pickApple: () => set({ pay: 'apple' }), pickPaypal: () => set({ pay: 'paypal' }),
     isCard: s.pay === 'card', m0: m('card'), m1: m('apple'), m2: m('paypal'), r0: r('card'), r1: r('apple'), r2: r('paypal'),
-    cards: [['Mastercard', 'xxxx xxxx xxxx 1234'], ['Visa', 'xxxx xxxx xxxx 9876']].map(([n, num], i) => ({ name: n, num, st: s.card === i && !s.addCard ? 'box-shadow:0 0 0 2px #F7A23F' : '', pick: () => set({ card: i, addCard: false }) })),
+    cards: [['Mastercard', 'xxxx xxxx xxxx 1234'], ['Visa', 'xxxx xxxx xxxx 9876']].map(([n, num], i) => ({ name: n, num, st: s.card === i && !s.addCard ? 'box-shadow:0 0 0 2px var(--hg-p)' : '', pick: () => set({ card: i, addCard: false }) })),
     addCard: s.addCard, toggleAddCard: () => set({ addCard: !s.addCard }), cardNum: s.cardNum, onCardNum: (e) => set({ cardNum: e.target.value }),
     billing: s.billing, toggleBilling: () => set({ billing: !s.billing }),
     bookLabel: s.payLater ? 'Reserve · ' + s.cur + '0 today' : (s.pay === 'apple' ? 'Pay with Apple Pay' : s.pay === 'paypal' ? 'Continue to PayPal' : 'Book Your Stay'), book,
@@ -698,7 +769,7 @@ renderVals() {
     // search panel
     showBrowse: !q && !s.browse, showList: !!q || !!s.browse,
     browseTiles: ['Continents', 'Countries', 'Regions'].map((n) => ({ name: n, pc: 'pimg p-' + n.toLowerCase(), pick: () => set({ browse: n, group: null }) })),
-    topCities: [['Istanbul', 'istanbul'], ['London', 'london'], ['São Paulo', 'saopaulo'], ['Hong Kong', 'hongkong'], ['Los Angeles', 'losangeles'], ['Toronto', 'toronto'], ['Paris', 'paris']].map(([n, k]) => ({ name: n, pc: 'pimg p-' + k, st: s.loc === n ? 'outline:3px solid #F7A23F;outline-offset:-3px' : '', pick: () => set({ loc: n, locQ: n, panel: 'dates', browse: null }) })),
+    topCities: [['Istanbul', 'istanbul'], ['London', 'london'], ['São Paulo', 'saopaulo'], ['Hong Kong', 'hongkong'], ['Los Angeles', 'losangeles'], ['Toronto', 'toronto'], ['Paris', 'paris']].map(([n, k]) => ({ name: n, pc: 'pimg p-' + k, st: s.loc === n ? 'outline:3px solid var(--hg-p);outline-offset:-3px' : '', pick: () => set({ loc: n, locQ: n, panel: 'dates', browse: null }) })),
     pNotLoc: !!s.panel && s.panel !== 'loc', toLoc: () => set({ panel: 'loc' }), locOrAny: s.loc || 'Anywhere',
     panelOpen: !!s.panel, closePanel: () => { if (s.panelClosing) return; set({ panelClosing: true }); clearTimeout(this.pt); this.pt = setTimeout(() => this.setState({ panel: null, panelFrom: null, panelClosing: false }), 230); },
     ddCls: s.panelClosing ? 'dd-out' : 'dd-in', bdCls: s.panelClosing ? 'bd-out' : 'bd-in',
@@ -707,7 +778,7 @@ renderVals() {
     locQ: s.locQ, onLocQ: (e) => set({ locQ: e.target.value }), sugTitle: q ? 'MATCHES' : (s.group ? s.group : (s.browse || '')).toUpperCase(), hasBack: !q && !!s.browse, backLabel: s.group ? '‹ ' + s.browse : '‹ All destinations', goBack: () => set(s.group ? { group: null } : { browse: null }), sugg,
     anywhere: () => set({ loc: '', locQ: '', panel: 'dates' }),
     isCal: !s.flex, isFlex: s.flex, calTab: () => set({ flex: false }), flexTab: () => set({ flex: true, s: null, e: null }),
-    calTabSt: !s.flex ? 'background:#8A8A8A;color:#fff' : 'border:1.5px solid #8A8A8A;border-top:none', flexTabSt: s.flex ? 'background:#8A8A8A;color:#fff' : 'border:1.5px solid #8A8A8A;border-top:none',
+    calTabSt: !s.flex ? 'background:var(--hg-acc);color:#fff' : 'border:1.5px solid var(--hg-acc);border-top:none', flexTabSt: s.flex ? 'background:var(--hg-acc);color:#fff' : 'border:1.5px solid var(--hg-acc);border-top:none',
     days, monthName: MONTHS[s.calM], prevM: () => set({ calM: Math.max(0, s.calM - 1) }), nextM: () => set({ calM: Math.min(11, s.calM + 1) }),
     flexLens: ['A weekend', 'A week', 'A month'].map((n) => ({ name: n, st: chipSt(s.flexLen === n), pick: () => set({ flexLen: n }) })),
     flexMonths: ['Jan', 'Feb', 'Mar', 'Apr', 'May', 'Jun'].map((n) => ({ name: n, st: chipSt(s.flexMon === n), pick: () => set({ flexMon: n }) })),
@@ -721,7 +792,7 @@ renderVals() {
     filtersOpen: s.filtersOpen, closeFilters: () => set({ filtersOpen: false }), count: liveCount,
     resetFilters: () => set({ fT: [], fMax: 400, fA: [], fR: 0, fE: [] }),
     fTypes: ['Rooms', 'Cottages', 'Hotels', 'Cabins'].map((n) => ({ name: n, st: chipSt(s.fT.includes(n)), pick: toggleIn('fT', n) })),
-    bars: [22, 36, 52, 70, 86, 64, 52, 36].map((v, i) => ({ st: 'height:' + v + '%;background:' + (80 + i * 40 <= s.fMax ? '#F7A23F' : '#FCD9A8') })),
+    bars: [22, 36, 52, 70, 86, 64, 52, 36].map((v, i) => ({ st: 'height:' + v + '%;background:' + (80 + i * 40 <= s.fMax ? 'var(--hg-p)' : 'var(--hg-tint2)') })),
     fMax: s.fMax, onMax: (e) => set({ fMax: +e.target.value }), maxLabel: s.fMax >= 400 ? 'Any price' : 'Up to ' + fmt(s.fMax),
     fAm: ['Essentials', 'Kitchen', 'Workspace', 'Accessibility', 'Fireplace', 'Breakfast'].map((n) => ({ name: n, st: chipSt(s.fA.includes(n)), pick: toggleIn('fA', n) })),
     fRates: [['Any', 0], ['4+ ★', 4], ['4.5+ ★', 4.5], ['4.8+ ★', 4.8]].map(([n, v]) => ({ name: n, st: chipSt(s.fR === v), pick: () => set({ fR: v }) })),
@@ -730,7 +801,7 @@ renderVals() {
     loginOpen: !!s.login && (isApp || s.screen === 'listing' || s.screen === 'booking'), lForm: s.login === 'form', lVerify: s.login === 'verify',
     closeLogin: () => set({ login: null, pending: false }), signup: s.signup,
     tabLogin: () => set({ signup: false, loginErr: '' }), tabSignup: () => set({ signup: true, loginErr: '' }),
-    tabLSt: !s.signup ? 'background:#8A8A8A;color:#fff' : 'color:#6E6E6E', tabSSt: s.signup ? 'background:#8A8A8A;color:#fff' : 'color:#6E6E6E',
+    tabLSt: !s.signup ? 'background:var(--hg-acc);color:#fff' : 'color:var(--hg-mut)', tabSSt: s.signup ? 'background:var(--hg-acc);color:#fff' : 'color:var(--hg-mut)',
     name: s.name, onName: (e) => set({ name: e.target.value }),
     email: s.email, onEmail: (e) => set({ email: e.target.value, loginErr: '' }), emailSt: /.+@.+\..+/.test(s.email) ? 'border-color:#2EA44F' : '',
     pw: s.pw, onPw: (e) => set({ pw: e.target.value, loginErr: '' }), pwType: s.showPw ? 'text' : 'password', togglePw: () => set({ showPw: !s.showPw }),

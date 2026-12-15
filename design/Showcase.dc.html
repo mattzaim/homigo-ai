@@ -14,10 +14,11 @@ body{margin:0}
 html,body{overscroll-behavior:none}
 </style>
 </helmet>
-<div style="height:100vh;overflow:hidden;box-sizing:border-box;background:#F4EFE8;display:flex;align-items:center;justify-content:center;padding:24px 16px;font-family:Nunito,system-ui,sans-serif">
+<div style="height:100vh;overflow:hidden;box-sizing:border-box;background:{{ pageBg }};display:flex;align-items:center;justify-content:center;padding:24px 16px;font-family:Nunito,system-ui,sans-serif;position:relative;transition:background .3s">
+<button onClick="{{ toggle }}" aria-label="{{ toggleLabel }}" style="position:absolute;top:16px;right:16px;z-index:5;display:flex;align-items:center;gap:8px;height:44px;padding:0 16px;border-radius:999px;border:none;cursor:pointer;font-family:inherit;font-size:15px;font-weight:800;box-shadow:0 4px 14px rgba(0,0,0,.18);{{ btnSt }}"><sc-if value="{{ day }}" hint-placeholder-val="{{ false }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg></sc-if><sc-if value="{{ night }}" hint-placeholder-val="{{ true }}"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg></sc-if>{{ btnText }}</button>
 <div style="zoom:{{ zoom }};padding:10px;border-radius:56px;background:#1C1C1E;box-shadow:0 30px 80px rgba(60,40,20,.28)">
 <div style="width:402px;height:874px;border-radius:46px;overflow:hidden;position:relative;background:#fff">
-<dc-import name="App" hint-size="402px,874px"></dc-import>
+<dc-import name="App" theme="{{ theme }}" hint-size="402px,874px"></dc-import>
 <div aria-hidden="true" style="position:absolute;top:11px;left:50%;transform:translateX(-50%);width:124px;height:36px;border-radius:20px;background:#000;z-index:100;pointer-events:none;display:flex;align-items:center;justify-content:flex-end;padding-right:12px;box-sizing:border-box"><span style="width:11px;height:11px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#2a2a3a,#0a0a12 70%)"></span></div>
 </div>
 </div>
@@ -31,7 +32,12 @@ renderVals() {
   const w = (typeof window !== 'undefined' && window.innerWidth) || 1280;
   const h = (typeof window !== 'undefined' && window.innerHeight) || 960;
   const z = Math.max(0.4, Math.min(1, (h - 48) / 894, (w - 32) / 422));
-  return { zoom: z.toFixed(3) };
+  const night = (this.state && this.state.night) !== false;
+  return { zoom: z.toFixed(3), night, day: !night, theme: night ? 'Night' : 'Day',
+    pageBg: night ? '#121212' : '#F4EFE8',
+    btnSt: night ? 'background:#2A2A2A;color:#FFFFFF' : 'background:#FFFFFF;color:#444444',
+    btnText: night ? 'Night' : 'Day', toggleLabel: night ? 'Switch to day theme' : 'Switch to night theme',
+    toggle: () => this.setState({ night: !night }) };
 }
 }
 </script>
