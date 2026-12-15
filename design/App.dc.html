@@ -560,7 +560,8 @@ renderVals() {
   const booked = (l, t) => (Math.floor(Math.round(t / DAY) / 3) + l.id * 5) % 13 === 0;
   const rangeFree = (l, a, b) => { for (let t = a; t < b; t += DAY) if (booked(l, t)) return false; return true; };
   const isAvail = (l) => !nights || rangeFree(l, S0, E0);
-  const res = DATA.filter((l) => match(l) && (s.showUnavail || isAvail(l))).sort(sorters[s.sort]).sort((a, b) => isAvail(b) - isAvail(a)).sort((a, b) => (b === PIN) - (a === PIN));
+  const pinOn = !s.sort && !(s.loc || s.cat !== 'All' || s.fT.length || s.fMax < 400 || s.fA.length || s.fR || s.fE.length || s.s || s.flex);
+  const res = DATA.filter((l) => match(l) && (s.showUnavail || isAvail(l))).sort(sorters[s.sort]).sort((a, b) => isAvail(b) - isAvail(a)).sort((a, b) => (pinOn && b === PIN) - (pinOn && a === PIN));
   const unavailN = res.filter((l) => !isAvail(l)).length;
   const fav = (id) => () => { const f = { ...s.favs, [id]: !s.favs[id] }; set({ favs: f }); toast(f[id] ? 'Saved to Favorites' : 'Removed from Favorites'); };
   const open = (id) => () => set({ screen: 'listing', sel: id, sortOpen: false });
