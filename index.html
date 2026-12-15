@@ -8,7 +8,10 @@
 <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
 <style>
   html, body { margin: 0; height: 100%; overscroll-behavior: none; }
-  body { background: #F4EFE8; font-family: Nunito, system-ui, sans-serif; }
+  body { background: #121212; font-family: Nunito, system-ui, sans-serif; transition: background .3s; }
+  body.day { background: #F4EFE8; }
+  #themeBtn { position: fixed; top: 16px; right: 16px; z-index: 5; display: flex; align-items: center; gap: 8px; height: 44px; padding: 0 16px; border-radius: 999px; border: none; cursor: pointer; font-family: inherit; font-size: 15px; font-weight: 800; box-shadow: 0 4px 14px rgba(0,0,0,.18); background: #2A2A2A; color: #fff; }
+  body.day #themeBtn { background: #fff; color: #444; }
   .stage { height: 100vh; overflow: hidden; display: flex; align-items: center; justify-content: center; padding: 24px 16px; box-sizing: border-box; }
   .bezel { padding: 10px; border-radius: 56px; background: #1C1C1E; box-shadow: 0 30px 80px rgba(60,40,20,.28); }
   .screen { width: 402px; height: 874px; border-radius: 46px; overflow: hidden; position: relative; background: #fff; }
@@ -18,6 +21,7 @@
 </style>
 </head>
 <body>
+<button id="themeBtn" type="button"></button>
 <div class="stage">
   <div class="bezel" id="bezel">
     <div class="screen">
@@ -35,7 +39,18 @@
     document.getElementById('bezel').style.zoom = z.toFixed(3);
   }
   addEventListener('resize', fit); fit();
-  DCRuntime.mount('design/App.dc.html', document.getElementById('app'));
+  var SUN = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4.5"></circle><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"></path></svg>';
+  var MOON = '<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"></path></svg>';
+  var night = true, app = null, btn = document.getElementById('themeBtn');
+  function paint() {
+    document.body.classList.toggle('day', !night);
+    btn.innerHTML = (night ? SUN : MOON) + (night ? 'Day Theme' : 'Night Theme');
+    btn.setAttribute('aria-label', night ? 'Switch to day theme' : 'Switch to night theme');
+    if (app) app.setProps({ theme: night ? 'Night' : 'Day' });
+  }
+  btn.addEventListener('click', function () { night = !night; paint(); });
+  paint();
+  DCRuntime.mount('design/App.dc.html', document.getElementById('app'), { theme: 'Night' }).then(function (a) { app = a; paint(); });
 </script>
 </body>
 </html>

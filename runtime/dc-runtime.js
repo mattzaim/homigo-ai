@@ -123,7 +123,7 @@
     renderVals() { return {}; }
   }
 
-  async function mount(url, container) {
+  async function mount(url, container, extra) {
     const text = await (await fetch(url)).text();
     const doc = new DOMParser().parseFromString(text, 'text/html');
     const xdc = doc.querySelector('x-dc');
@@ -135,7 +135,15 @@
     class Root extends Logic {
       render() { return h(React.Fragment, null, renderNodes(nodes, this.renderVals() || {}, 'r')); }
     }
-    ReactDOM.createRoot(container).render(h(Root, {}));
+    const defaults = {};
+    try {
+      const dp = JSON.parse((doc.querySelector('script[type="text/x-dc"]') || { getAttribute: () => '{}' }).getAttribute('data-props') || '{}');
+      Object.keys(dp).forEach((k) => { if (k[0] !== '$' && dp[k] && 'default' in dp[k]) defaults[k] = dp[k].default; });
+    } catch (e) {}
+    const root = ReactDOM.createRoot(container);
+    let current = Object.assign({}, defaults, extra || {});
+    root.render(h(Root, current));
+    return { setProps(p) { current = Object.assign({}, current, p); root.render(h(Root, current)); } };
   }
 
   window.DCRuntime = { mount, DCLogic };
