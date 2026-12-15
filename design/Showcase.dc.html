@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>HomiGo app</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+html,body{overscroll-behavior:none}
+</style>
+</helmet>
+<div style="height:100vh;overflow:hidden;box-sizing:border-box;background:#F4EFE8;display:flex;align-items:center;justify-content:center;padding:24px 16px;font-family:Nunito,system-ui,sans-serif">
+<div style="zoom:{{ zoom }};padding:10px;border-radius:56px;background:#1C1C1E;box-shadow:0 30px 80px rgba(60,40,20,.28)">
+<div style="width:402px;height:874px;border-radius:46px;overflow:hidden;position:relative;background:#fff">
+<dc-import name="App" hint-size="402px,874px"></dc-import>
+<div aria-hidden="true" style="position:absolute;top:11px;left:50%;transform:translateX(-50%);width:124px;height:36px;border-radius:20px;background:#000;z-index:100;pointer-events:none;display:flex;align-items:center;justify-content:flex-end;padding-right:12px;box-sizing:border-box"><span style="width:11px;height:11px;border-radius:50%;background:radial-gradient(circle at 35% 35%,#2a2a3a,#0a0a12 70%)"></span></div>
+</div>
+</div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":960}}'>
+class Component extends DCLogic {
+componentDidMount() { this.onResize = () => this.forceUpdate(); window.addEventListener('resize', this.onResize); }
+componentWillUnmount() { window.removeEventListener('resize', this.onResize); }
+renderVals() {
+  const w = (typeof window !== 'undefined' && window.innerWidth) || 1280;
+  const h = (typeof window !== 'undefined' && window.innerHeight) || 960;
+  const z = Math.max(0.4, Math.min(1, (h - 48) / 894, (w - 32) / 422));
+  return { zoom: z.toFixed(3) };
+}
+}
+</script>
+</body>
+</html>

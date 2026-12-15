@@ -1,0 +1,435 @@
+{
+  "v": 3,
+  "attachments": {},
+  "boards": {
+    "01-Loading.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Loading",
+      "w": 402,
+      "x": 7925,
+      "y": 0
+    },
+    "02-Skeleton.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Landing skeleton",
+      "w": 402,
+      "x": 8407,
+      "y": 0
+    },
+    "03-Landing.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Landing loaded",
+      "w": 402,
+      "x": 8889,
+      "y": 0
+    },
+    "04-Login.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Login modal",
+      "w": 402,
+      "x": 7925,
+      "y": 1254
+    },
+    "05-LoginEmail.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Login email input",
+      "w": 402,
+      "x": 8407,
+      "y": 1254
+    },
+    "06-LoginAutofill.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Login email autofilled",
+      "w": 402,
+      "x": 8889,
+      "y": 1254
+    },
+    "07-LoginPassword.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Login password input",
+      "w": 402,
+      "x": 9371,
+      "y": 1254
+    },
+    "08-LoginSubmitted.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Login submitted",
+      "w": 402,
+      "x": 9853,
+      "y": 1254
+    },
+    "09-Verify.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Verification",
+      "w": 402,
+      "x": 10335,
+      "y": 1254
+    },
+    "10-VerifyOption.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Verification option selected",
+      "w": 402,
+      "x": 10817,
+      "y": 1254
+    },
+    "11-VerifyInput.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Verification code input",
+      "w": 402,
+      "x": 11299,
+      "y": 1254
+    },
+    "12-VerifyAutofill.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Verification autofilled",
+      "w": 402,
+      "x": 11781,
+      "y": 1254
+    },
+    "13-Home.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Home logged in",
+      "w": 402,
+      "x": 7925,
+      "y": 2508
+    },
+    "14-Location.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Location input selected",
+      "w": 402,
+      "x": 8407,
+      "y": 2508
+    },
+    "15-LocationAutofill.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Location autofilled",
+      "w": 402,
+      "x": 8889,
+      "y": 2508
+    },
+    "16-LocationSelected.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Location option selected",
+      "w": 402,
+      "x": 9371,
+      "y": 2508
+    },
+    "17-Calendar.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Calendar selected",
+      "w": 402,
+      "x": 9853,
+      "y": 2508
+    },
+    "18-CalendarNext.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Calendar next month",
+      "w": 402,
+      "x": 10335,
+      "y": 2508
+    },
+    "19-CalendarDate.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Calendar date clicked",
+      "w": 402,
+      "x": 10817,
+      "y": 2508
+    },
+    "20-CalendarRange.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Calendar date range complete",
+      "w": 402,
+      "x": 11299,
+      "y": 2508
+    },
+    "21-Guests.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Guest count default",
+      "w": 402,
+      "x": 11781,
+      "y": 2508
+    },
+    "22-ResultsSkeleton.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Results skeleton",
+      "w": 402,
+      "x": 7925,
+      "y": 3762
+    },
+    "23-Results.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Results loaded",
+      "w": 402,
+      "x": 8407,
+      "y": 3762
+    },
+    "24-Filters.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Filters",
+      "w": 402,
+      "x": 8889,
+      "y": 3762
+    },
+    "25-FiltersPrice.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Filters price range filled",
+      "w": 402,
+      "x": 9371,
+      "y": 3762
+    },
+    "26-ResultsFiltered.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Results filtered",
+      "w": 402,
+      "x": 9853,
+      "y": 3762
+    },
+    "27-SortOpen.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Sort dropdown open",
+      "w": 402,
+      "x": 10335,
+      "y": 3762
+    },
+    "28-SortSelected.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Sort option selected",
+      "w": 402,
+      "x": 10817,
+      "y": 3762
+    },
+    "29-Listing.dc.html": {
+      "h": 1374,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Listing",
+      "w": 402,
+      "x": 7925,
+      "y": 5016
+    },
+    "30-Booking.dc.html": {
+      "h": 1374,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Booking payment option selected",
+      "w": 402,
+      "x": 8407,
+      "y": 5016
+    },
+    "31-BookingPayment.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Booking Apple Pay selected",
+      "w": 402,
+      "x": 8889,
+      "y": 5016
+    },
+    "32-Confirmation.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "Booking confirmed",
+      "w": 402,
+      "x": 9371,
+      "y": 5016
+    },
+    "App.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "radius": 44,
+      "title": "HomiGo · Full working app",
+      "w": 402,
+      "x": 6900,
+      "y": 0
+    },
+    "Figma.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "title": "HomiGo · Figma screens (click-through)",
+      "w": 402,
+      "x": 11694,
+      "y": -2478
+    },
+    "Library-jjax.dc.html": {
+      "h": 6896,
+      "title": "HomiGo · Design library copy",
+      "w": 1440,
+      "x": 18171,
+      "y": 0
+    },
+    "Library.dc.html": {
+      "h": 1727,
+      "title": "HomiGo · Design library",
+      "w": 1440,
+      "x": 16651,
+      "y": 0
+    },
+    "Main.dc.html": {
+      "h": 980,
+      "title": "A · Concierge",
+      "w": 1320,
+      "x": -5529,
+      "y": -3458
+    },
+    "Prototype.dc.html": {
+      "h": 874,
+      "is_interactive": true,
+      "title": "HomiGo · App prototype",
+      "w": 402,
+      "x": 11219,
+      "y": -2478
+    },
+    "Showcase.dc.html": {
+      "expand": "fill",
+      "h": 960,
+      "is_interactive": true,
+      "title": "HomiGo · Framed app (share view)",
+      "w": 1280,
+      "x": 4664,
+      "y": 0
+    }
+  },
+  "createdOnFiles": {
+    "at": "2026-12-14T10:00:00Z",
+    "v": 1
+  },
+  "designSystems": [],
+  "launch": {
+    "file": "Showcase.dc.html",
+    "view": "focused"
+  },
+  "notes": {
+    "sec1": {
+      "kind": "title1",
+      "maxW": 4338,
+      "text": "2 · Login",
+      "w": 240,
+      "x": 7925,
+      "y": 994
+    },
+    "sec2": {
+      "kind": "title1",
+      "maxW": 4338,
+      "text": "3 · Searching",
+      "w": 240,
+      "x": 7925,
+      "y": 2248
+    },
+    "sec3": {
+      "kind": "title1",
+      "maxW": 3374,
+      "text": "4 · Comparing",
+      "w": 240,
+      "x": 7925,
+      "y": 3502
+    },
+    "sec4": {
+      "kind": "title1",
+      "maxW": 1928,
+      "text": "5 · Reviewing & Booking",
+      "w": 240,
+      "x": 7925,
+      "y": 4756
+    }
+  },
+  "order": [
+    "Main.dc.html",
+    "Prototype.dc.html",
+    "Figma.dc.html",
+    "01-Loading.dc.html",
+    "02-Skeleton.dc.html",
+    "03-Landing.dc.html",
+    "04-Login.dc.html",
+    "05-LoginEmail.dc.html",
+    "06-LoginAutofill.dc.html",
+    "07-LoginPassword.dc.html",
+    "08-LoginSubmitted.dc.html",
+    "09-Verify.dc.html",
+    "10-VerifyOption.dc.html",
+    "11-VerifyInput.dc.html",
+    "12-VerifyAutofill.dc.html",
+    "13-Home.dc.html",
+    "14-Location.dc.html",
+    "15-LocationAutofill.dc.html",
+    "16-LocationSelected.dc.html",
+    "17-Calendar.dc.html",
+    "18-CalendarNext.dc.html",
+    "19-CalendarDate.dc.html",
+    "20-CalendarRange.dc.html",
+    "21-Guests.dc.html",
+    "22-ResultsSkeleton.dc.html",
+    "23-Results.dc.html",
+    "24-Filters.dc.html",
+    "25-FiltersPrice.dc.html",
+    "26-ResultsFiltered.dc.html",
+    "27-SortOpen.dc.html",
+    "28-SortSelected.dc.html",
+    "29-Listing.dc.html",
+    "30-Booking.dc.html",
+    "31-BookingPayment.dc.html",
+    "32-Confirmation.dc.html",
+    "App.dc.html",
+    "Showcase.dc.html",
+    "Library.dc.html",
+    "Library-jjax.dc.html"
+  ],
+  "pages": [],
+  "title": "HomiGo AI — 3 directions"
+}
